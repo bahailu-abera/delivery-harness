@@ -18,6 +18,12 @@ from delivery_harness.orchestration.order_manager import (
 )
 from delivery_harness.runtime.router import RuntimeRouter
 
+from delivery_harness.agents.llm import LLMClient
+
+from delivery_harness.orchestration.pipeline import (
+    Pipeline,
+)
+
 
 settings = get_settings()
 
@@ -53,6 +59,19 @@ async def lifespan(app: FastAPI):
     settings.initialize_directories()
 
     await database.initialize()
+
+    llm = LLMClient(settings)
+
+    pipeline = Pipeline(
+        settings=settings,
+        orders=orders,
+        ledger=ledger,
+        llm=llm,
+    )
+
+    pipeline_task = asyncio.create_task(
+        pipeline.run()
+    )
 
     logger.info("Starting %s", settings.harness_name)
 
@@ -109,6 +128,13 @@ async def lifespan(app: FastAPI):
                 *active_deliveries,
                 return_exceptions=True,
             )
+
+        pipeline_task.cancel()
+
+        with suppress(asyncio.CancelledError):
+            await pipeline_task
+
+        await llm.close()
 
         await database.close()
 
