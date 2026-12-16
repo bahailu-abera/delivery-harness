@@ -1,0 +1,29 @@
+services:
+  harness:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: delivery-harness
+
+    env_file:
+      - .env
+
+    ports:
+      - "127.0.0.1:${PORT:-8000}:${PORT:-8000}"
+
+    volumes:
+      - harness-data:/data
+      - ./src:/app/src:ro
+      - ./templates:/app/templates:ro
+
+    init: true
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+volumes:
+  harness-data:

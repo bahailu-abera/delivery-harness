@@ -1,0 +1,10 @@
+google-genai
+mcp
+pydantic
+pydantic-settings
+httpx
+fastapi
+uvicorn
+aiosqlite
+gitpython
+pyyaml
