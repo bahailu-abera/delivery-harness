@@ -1,10 +1,19 @@
+import asyncio
 import logging
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, suppress
 
 import uvicorn
 from fastapi import FastAPI
 
 from delivery_harness.config import get_settings
+from delivery_harness.communication.factory_contract import (
+    FactoryContract,
+)
+from delivery_harness.communication.relay import RelayClient
+from delivery_harness.orchestration.order_manager import (
+    OrderManager,
+)
+from delivery_harness.runtime.router import RuntimeRouter
 
 
 settings = get_settings()
@@ -16,21 +25,62 @@ logging.basicConfig(
 
 logger = logging.getLogger(__name__)
 
+orders = OrderManager()
+router = RuntimeRouter()
+
+contract = FactoryContract(
+    settings=settings,
+    orders=orders,
+    router=router,
+)
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+
     settings.initialize_directories()
 
-    logger.info("Starting %s", settings.harness_name)
-    logger.info("Transport: %s", settings.simhours_transport)
     logger.info(
-        "Deployment backend: %s",
-        settings.deployment_backend or "not configured",
+        "Starting %s",
+        settings.harness_name,
     )
 
-    yield
+    relay_task = None
 
-    logger.info("Shutting down harness")
+    if settings.simhours_transport == "relay":
+
+        if settings.simhours_relay_key:
+
+            relay = RelayClient(
+                settings=settings,
+                contract=contract,
+            )
+
+            relay_task = asyncio.create_task(
+                relay.run()
+            )
+
+        else:
+            logger.warning(
+                "Relay key missing; running locally only"
+            )
+
+    else:
+        logger.warning(
+            "HTTPS transport is not implemented yet"
+        )
+
+    try:
+        yield
+
+    finally:
+        if relay_task:
+            relay_task.cancel()
+
+            with suppress(asyncio.CancelledError):
+                await relay_task
+
+        logger.info("Harness stopped")
 
 
 app = FastAPI(

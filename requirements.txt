@@ -1,5 +1,5 @@
 google-genai
-mcp
+mcp==2.3.0
 pydantic
 pydantic-settings
 httpx
