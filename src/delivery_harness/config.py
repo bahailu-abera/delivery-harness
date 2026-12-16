@@ -43,6 +43,10 @@ class Settings(BaseSettings):
     # Deployment
     deployment_backend: Literal["docker", "process"] | None = None
 
+    app_startup_timeout: int = 30
+    app_request_timeout: int = 45
+    app_shutdown_timeout: int = 5
+
     # Execution limits
     max_discovery_questions: int = Field(
         default=60, ge=1, le=60

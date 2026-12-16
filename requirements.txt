@@ -8,3 +8,7 @@ uvicorn
 aiosqlite
 gitpython
 pyyaml
+
+pytest
+pytest-asyncio
+ruff

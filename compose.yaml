@@ -16,6 +16,7 @@ services:
       - harness-data:/data
       - ./src:/app/src:ro
       - ./templates:/app/templates:ro
+      - ./tests:/app/tests:ro
 
     init: true
 
