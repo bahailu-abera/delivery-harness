@@ -13,6 +13,10 @@ from delivery_harness.orchestration.order_manager import (
 )
 from delivery_harness.runtime.router import RuntimeRouter
 
+from delivery_harness.storage.database import Database
+
+from delivery_harness.models.contract import DeliverResponse
+
 
 class FactoryContract:
 
@@ -21,12 +25,13 @@ class FactoryContract:
         settings: Settings,
         orders: OrderManager,
         router: RuntimeRouter,
+        database: Database,
     ):
         self.settings = settings
         self.orders = orders
         self.router = router
+        self.db = database
 
-        self.delivery_results = {}
         self.delivery_tasks = {}
         self.delivery_lock = asyncio.Lock()
 
@@ -52,10 +57,43 @@ class FactoryContract:
             request.order_id
         )
 
-    async def deliver(self, arguments):
-        request = DeliverRequest.model_validate(
-            arguments
+    async def _execute_delivery(
+        self,
+        request: DeliverRequest,
+    ) -> DeliverResponse:
+
+        key = (
+            request.product_id,
+            request.request_id,
         )
+
+        try:
+            response = await self.router.deliver(request)
+
+            await self.db.execute(
+                """
+                UPDATE deliveries
+                SET state = 'completed',
+                    response_json = ?
+                WHERE product_id = ?
+                AND request_id = ?
+                """,
+                (
+                    response.model_dump_json(),
+                    *key,
+                ),
+            )
+
+            return response
+
+        finally:
+            async with self.delivery_lock:
+                self.delivery_tasks.pop(key, None)
+
+
+    async def deliver(self, arguments):
+
+        request = DeliverRequest.model_validate(arguments)
 
         key = (
             request.product_id,
@@ -64,32 +102,51 @@ class FactoryContract:
 
         async with self.delivery_lock:
 
-            if key in self.delivery_results:
-                return self.delivery_results[key]
-
             task = self.delivery_tasks.get(key)
 
             if task is None:
+
+                existing = await self.db.fetchone(
+                    """
+                    SELECT state, response_json
+                    FROM deliveries
+                    WHERE product_id = ?
+                    AND request_id = ?
+                    """,
+                    key,
+                )
+
+                if existing:
+
+                    if existing["state"] == "completed":
+
+                        return DeliverResponse.model_validate_json(
+                            existing["response_json"]
+                        )
+
+                    raise RuntimeError(
+                        "Previous delivery requires reconciliation"
+                    )
+
+                await self.db.execute(
+                    """
+                    INSERT INTO deliveries (
+                        product_id,
+                        request_id,
+                        state
+                    )
+                    VALUES (?, ?, 'processing')
+                    """,
+                    key,
+                )
+
                 task = asyncio.create_task(
-                    self.router.deliver(request)
+                    self._execute_delivery(request)
                 )
 
                 self.delivery_tasks[key] = task
 
-        try:
-            response = await asyncio.shield(task)
-
-        except Exception:
-            async with self.delivery_lock:
-                self.delivery_tasks.pop(key, None)
-
-            raise
-
-        async with self.delivery_lock:
-            self.delivery_results[key] = response
-            self.delivery_tasks.pop(key, None)
-
-        return response
+        return await asyncio.shield(task)
 
     async def dispatch(
         self,

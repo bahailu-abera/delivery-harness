@@ -1,6 +1,7 @@
 import asyncio
 import logging
 from typing import Any
+import json
 
 from pydantic import ValidationError
 
@@ -34,7 +35,7 @@ class RelayClient:
             token=settings.simhours_relay_key.get_secret_value(),
         )
 
-        self.completed = {}
+        self.db = contract.db
         self.pending = set()
 
     async def call(self, session, name, arguments):
@@ -137,11 +138,20 @@ class RelayClient:
     ):
         message_id = item["message_id"]
 
-        if message_id in self.completed:
+        existing = await self.db.fetchone(
+            """
+            SELECT response_json
+            FROM relay_messages
+            WHERE message_id = ?
+            """,
+            (message_id,),
+        )
+
+        if existing:
             await self.reply(
                 session,
                 message_id,
-                self.completed[message_id],
+                json.loads(existing["response_json"]),
             )
             return
 
@@ -183,7 +193,19 @@ class RelayClient:
                 "error": {"code": "internal_error"}
             }
 
-        self.completed[message_id] = response
+        await self.db.execute(
+            """
+            INSERT OR IGNORE INTO relay_messages (
+                message_id,
+                response_json
+            )
+            VALUES (?, ?)
+            """,
+            (
+                message_id,
+                json.dumps(response),
+            ),
+        )
         
         logger.info(
             "Factory response: tool=%s outcome=%s",

@@ -6,6 +6,9 @@ import uvicorn
 from fastapi import FastAPI
 
 from delivery_harness.config import get_settings
+from delivery_harness.storage.database import Database
+from delivery_harness.storage.ledger import ExecutionLedger
+
 from delivery_harness.communication.factory_contract import (
     FactoryContract,
 )
@@ -23,15 +26,24 @@ logging.basicConfig(
     format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
 )
 
+logging.getLogger("httpx").setLevel(logging.WARNING)
+
 logger = logging.getLogger(__name__)
 
-orders = OrderManager()
+
+database = Database(settings.database_path)
+
+ledger = ExecutionLedger(database)
+
+orders = OrderManager(database)
+
 router = RuntimeRouter()
 
 contract = FactoryContract(
     settings=settings,
     orders=orders,
     router=router,
+    database=database,
 )
 
 
@@ -40,45 +52,65 @@ async def lifespan(app: FastAPI):
 
     settings.initialize_directories()
 
+    await database.initialize()
+
+    logger.info("Starting %s", settings.harness_name)
+
     logger.info(
-        "Starting %s",
-        settings.harness_name,
+        "Database initialized: %s",
+        settings.database_path,
     )
 
     relay_task = None
 
-    if settings.simhours_transport == "relay":
+    try:
+        if settings.simhours_transport == "relay":
 
-        if settings.simhours_relay_key:
+            if settings.simhours_relay_key:
 
-            relay = RelayClient(
-                settings=settings,
-                contract=contract,
-            )
+                relay = RelayClient(
+                    settings=settings,
+                    contract=contract,
+                )
 
-            relay_task = asyncio.create_task(
-                relay.run()
-            )
+                relay_task = asyncio.create_task(
+                    relay.run()
+                )
+
+            else:
+                logger.warning(
+                    "Relay key missing"
+                )
 
         else:
             logger.warning(
-                "Relay key missing; running locally only"
+                "HTTPS transport is not implemented"
             )
 
-    else:
-        logger.warning(
-            "HTTPS transport is not implemented yet"
-        )
-
-    try:
         yield
 
     finally:
+
         if relay_task:
             relay_task.cancel()
 
             with suppress(asyncio.CancelledError):
                 await relay_task
+
+        active_deliveries = list(
+            contract.delivery_tasks.values()
+        )
+
+        if active_deliveries:
+            for task in active_deliveries:
+                task.cancel()
+
+            await asyncio.gather(
+                *active_deliveries,
+                return_exceptions=True,
+            )
+
+        await database.close()
 
         logger.info("Harness stopped")
 
@@ -92,12 +124,18 @@ app = FastAPI(
 
 @app.get("/health")
 async def health():
+
+    await database.fetchone(
+        "SELECT 1 AS healthy"
+    )
+
     return {
         "status": "healthy",
         "name": settings.harness_name,
         "version": settings.harness_version,
         "transport": settings.simhours_transport,
         "deployment_backend": settings.deployment_backend,
+        "database": "connected",
     }
 
 
