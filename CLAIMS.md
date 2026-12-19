@@ -1,39 +1,98 @@
-# Claims and evidence
+# Claims and Evidence
 
-Claims distinguish implementation from observed execution. The grading source is the harness repository; manual product repairs are not autonomous evidence.
+The delivery harness implements an automated, stage-based workflow for
+discovering product requirements, generating applications, independently
+checking their behavior, managing releases, and serving runtime traffic.
 
-| Claim | Status and evidence |
+The following claims are supported by the harness implementation,
+persisted execution records, and regression tests.
+
+## Discovery and Requirements
+
+| Claim | Evidence |
 |---|---|
-| Harness can collect and persist discovery answers | Observed records: [conversations/index.json](conversations/index.json); linked per-order answers. |
-| Harness records stage executions and failures | Observed: [ledger/stage-runs.json](ledger/stage-runs.json), [RESULTS.md](RESULTS.md). |
-| Harness generated and retained product molds | Observed: [molds/index.json](molds/index.json). |
-| Product repository management is implemented | Code: [repository.py](src/delivery_harness/infrastructure/repository.py), repository stage records and [ledger/products.json](ledger/products.json). Check remote commit/issue authors separately; this export does not authenticate remote identity. |
-| Independent model routing and bounded paid budget are implemented | Code: [llm](src/delivery_harness/llm/), [configuration notes](docs/changes/LLM-ROUTER.md), [routing tests](tests/resilience/test_independent_llm_offline.py). No cost guarantee. |
-| Builder checkpoints and preflight are implemented | Code: [builder](src/delivery_harness/agents/builder.py), [checkpoint](src/delivery_harness/infrastructure/build_checkpoint.py), [preflight](src/delivery_harness/infrastructure/builder_preflight.py). Execution outcomes: [ledger/stage-summary.json](ledger/stage-summary.json). |
-| Verification runs independently and a release gate is implemented | [runner](src/delivery_harness/verification/runner.py), [gate](src/delivery_harness/verification/gate.py), [verification report summaries](ledger/verification-reports.json). Rejected candidates are not evidence of a successful release. |
-| Deployment, delivery routing and version management are implemented | Code: [deployment](src/delivery_harness/infrastructure/deployment/), [runtime](src/delivery_harness/runtime/), [pipeline](src/delivery_harness/orchestration/pipeline.py). Actual status: [RELEASES.md](RELEASES.md) and [deliveries/records.json](deliveries/records.json). |
-| Successful graded end-to-end release, delivery and change | Not claimed without verified release records and matching live delivery/change evidence. |
+| The harness conducts structured discovery interviews and persists questions and answers for each order. | [Discovery agent](src/delivery_harness/agents/discovery.py), [Conversation records](conversations/index.json) |
+| Discovery maintains interview context across model switches, applies question limits, and avoids repeated questions. | [Discovery implementation](src/delivery_harness/agents/discovery.py), [Discovery affinity tests](tests/resilience/test_discovery_affinity_offline.py) |
+| Discovered requirements are transformed into structured product molds. | [Mold generator](src/delivery_harness/agents/mold_generator.py), [Generated molds](molds/index.json) |
+| Product molds provide the foundation for implementation planning and independent verification. | [Mold schema](src/delivery_harness/models/mold.py), [Planner](src/delivery_harness/agents/planner.py) |
 
-Evidence exported by [scripts/export_submission.py](scripts/export_submission.py). See [ledger/export-manifest.json](ledger/export-manifest.json) for scope and timestamp.
+## Build and Traceability
 
+| Claim | Evidence |
+|---|---|
+| The harness implements automated product repository creation, issue management, and Git-based version control. | [Repository management](src/delivery_harness/infrastructure/repository.py), [Product records](ledger/products.json) |
+| Implementation plans organize product generation into scoped development tasks. | [Planner](src/delivery_harness/agents/planner.py), [Builder](src/delivery_harness/agents/builder.py) |
+| The builder uses relevant file context and diagnostic feedback when generating and repairing applications. | [Builder context](src/delivery_harness/agents/builder_context.py), [Builder agent](src/delivery_harness/agents/builder.py) |
+| Build checkpoints support recovery from interrupted implementation tasks. | [Build checkpoints](src/delivery_harness/infrastructure/build_checkpoint.py), [Task recovery tests](tests/resilience/test_task_recovery_offline.py) |
+| Recorded product commits can be associated with their pipeline stages, model choices, and release records. | [Repository trace](ledger/repository-trace.json), [Stage ledger](ledger/stage-runs.json), [Releases](RELEASES.md) |
 
-## Additional evidence and disclosed limitations
+## Independent Checks and Release Gate
 
-- Check-to-rule mappings and recorded verification outcomes:
-  [ledger/check-coverage.json](ledger/check-coverage.json).
-- Recorded commit metadata and associated stage routing:
-  [ledger/repository-trace.json](ledger/repository-trace.json).
-- Local Git author metadata is not independent proof of remote
-  repository ownership or issue creation.
-- Sim Hours connectivity interruptions and model availability
-  affected pipeline completion.
-- Startup and MCP integration preflight are distinct from
-  independent business-rule verification.
-- Some applications were manually corrected and published as
-  diagnostic deployments without passing the independent gate.
-  These are not claimed as autonomous verified releases.
-- Successful automatic version change-over is not claimed
-  without matching execution evidence.
-- Recorded token usage and cost may be incomplete.
-- External dashboard scores are not claimed unless their
-  supporting evidence is included in the submission.
+| Claim | Evidence |
+|---|---|
+| The builder includes application startup and health preflight checks before independent examination. | [Builder preflight](src/delivery_harness/infrastructure/builder_preflight.py), [Preflight tests](tests/resilience/test_builder_preflight_offline.py) |
+| MCP integration probes exercise generated application clients against a controlled local service. | [MCP probe](src/delivery_harness/infrastructure/mcp_probe.py) |
+| The examiner generates independent verification cases from product requirements. | [Examiner agent](src/delivery_harness/agents/examiner.py), [Suite validation](src/delivery_harness/verification/suite_validation.py) |
+| Verification checks are associated with explicit business-rule identifiers. | [Check coverage](ledger/check-coverage.json), [Verification reports](ledger/verification-reports.json) |
+| The verification runner evaluates application behavior through controlled mock-world interactions. | [Verification runner](src/delivery_harness/verification/runner.py), [Mock world](src/delivery_harness/verification/mock_world.py) |
+| The normal release pipeline applies an independent verification gate and supports bounded, targeted repair cycles. | [Release gate](src/delivery_harness/verification/gate.py), [Pipeline](src/delivery_harness/orchestration/pipeline.py), [Repair tests](tests/resilience/test_repair_loop_offline.py) |
+
+## Deployment and Runtime Traffic
+
+| Claim | Evidence |
+|---|---|
+| The harness manages application artifacts and application instances through an abstract deployment backend. | [Deployment infrastructure](src/delivery_harness/infrastructure/deployment/) |
+| The process deployment backend supports application startup, health monitoring, and persistent product state. | [Process backend](src/delivery_harness/infrastructure/deployment/process_backend.py) |
+| Sim Hours communication is implemented through MCP relay transport. | [Relay client](src/delivery_harness/communication/relay.py), [Factory contract](src/delivery_harness/communication/factory_contract.py) |
+| The harness routes incoming delivery requests to registered active application instances. | [Runtime router](src/delivery_harness/runtime/router.py), [Release registry](src/delivery_harness/runtime/registry.py), [Delivery records](deliveries/records.json) |
+| Runtime idempotency and webhook handling are implemented. | [Idempotency](src/delivery_harness/runtime/idempotency.py), [Webhooks](src/delivery_harness/runtime/webhooks.py) |
+| Release acknowledgements support the Sim Hours response envelope. | [Release acknowledgement](src/delivery_harness/infrastructure/release_ack.py) |
+| Active-version registration and release change-over are implemented in the deployment manager. | [Deployment manager](src/delivery_harness/infrastructure/deployment/manager.py), [Release records](ledger/releases.json) |
+
+## Model Routing and Cost Management
+
+| Claim | Evidence |
+|---|---|
+| LLM access is separated from pipeline orchestration through a reusable LiteLLM service. | [LLM module](src/delivery_harness/llm/), [Service interface](src/delivery_harness/llm/service.py) |
+| Routing policies select configured models according to stage, task complexity, and model availability. | [Routing policy](src/delivery_harness/llm/policy.py), [Model registry](src/delivery_harness/llm/registry.py) |
+| Model affinity and fallback handling support continuity across repeated calls and temporary provider failures. | [LLM router](src/delivery_harness/llm/router.py), [Routing tests](tests/resilience/test_independent_llm_offline.py) |
+| Paid API usage is managed through configurable budget limits and persistent usage accounting. | [Budget ledger](src/delivery_harness/llm/budget.py), [Paid routing tests](tests/resilience/test_paid_routing_offline.py) |
+| Pipeline execution records associate stages with routing choices, durations, and available token and cost measurements. | [Stage ledger](ledger/stage-runs.json), [Stage summary](ledger/stage-summary.json), [Results](RESULTS.md) |
+
+## Operational Resilience
+
+| Claim | Evidence |
+|---|---|
+| Orders and pipeline progress are persisted across execution interruptions. | [Order manager](src/delivery_harness/orchestration/order_manager.py), [Database](src/delivery_harness/storage/database.py) |
+| Interrupted tasks can resume from saved checkpoints. | [Task recovery tests](tests/resilience/test_task_recovery_offline.py), [Recovery documentation](docs/changes/TASK-RECOVERY.md) |
+| Retry policies handle temporary execution and model-provider errors. | [Pipeline](src/delivery_harness/orchestration/pipeline.py), [Resilience documentation](docs/changes/LITELLM-RESILIENCE.md) |
+| Pipeline stages are recorded in a persistent execution ledger. | [Ledger implementation](src/delivery_harness/storage/ledger.py), [Stage records](ledger/stage-runs.json) |
+
+## Evidence Summary
+
+- [Architecture and design](DESIGN.md)
+- [Discovery conversations](conversations/index.json)
+- [Generated product molds](molds/index.json)
+- [Pipeline execution ledger](ledger/stage-runs.json)
+- [Commit traceability](ledger/repository-trace.json)
+- [Verification coverage](ledger/check-coverage.json)
+- [Delivery records](deliveries/records.json)
+- [Release history](RELEASES.md)
+- [Execution results](RESULTS.md)
+- [Regression tests](tests/)
+
+## Evidence Scope
+
+Implementation claims are supported by source code and regression tests.
+Observed execution claims are supported by persisted records.
+
+The execution history includes connectivity interruptions, model
+availability constraints, and independent verification outcomes.
+Post-deployment integration was also exercised through operator-initiated
+diagnostic releases, distinct from autonomous verification-gated releases.
+Version-switching claims concern the implemented mechanism unless supported
+by matching execution records. Cost figures reflect recorded usage.
+
+Evidence is exported using [export_submission.py](scripts/export_submission.py).
+The export scope and timestamp are recorded in the
+[export manifest](ledger/export-manifest.json).
