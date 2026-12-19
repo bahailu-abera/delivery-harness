@@ -1,0 +1,270 @@
+{
+  "order_id": "halden-order-1",
+  "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10",
+  "answers": [
+    {
+      "id": 1,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "Which specific conditions or customer requests require passing the ticket to your team (setting status to with_person), and what internal note or context should be attached?",
+      "created_at": "2026-12-16 19:44:40",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 2,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "When customer information is missing (such as order ID or specific item details), what exact workflow and ticket status should be used, and how should we follow up with the customer?",
+      "created_at": "2026-12-16 19:44:55",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "At 09:00: Return requests went up this month with the holidays coming."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 3,
+      "order_id": "halden-order-1",
+      "persona_id": "tomas",
+      "question": "What is the exact financial threshold/approval limit that requires team chat approval before issuing a refund, which channel should be used, and what details must be included in the request?",
+      "created_at": "2026-12-16 19:45:20",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 4,
+      "order_id": "halden-order-1",
+      "persona_id": "tomas",
+      "question": "What are the financial calculation rules regarding original shipping fees, partial returns, kit/bundle components, and store credit vs refunds?",
+      "created_at": "2026-12-16 19:45:23",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R5 Shipping. When the return is Halden Trail's error (wrong item, damaged on arrival, defective), the label is free and the original shipping fee is refunded. Otherwise the shipping fee is not refunded and an $8 label fee is deducted once per return."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 5,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What are the exact returns policy windows (days from delivery), conditions under which returns are accepted, rejected, or offered credit/exchange, and when are return shipping labels free vs charged?",
+      "created_at": "2026-12-16 19:45:28",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside. Prices include tax. R1 Return window. Unused items in original condition returned within 30 days of delivery get a full refund to the original payment method."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 6,
+      "order_id": "halden-order-1",
+      "persona_id": "sam",
+      "question": "What technical requirements exist for handling incoming webhooks (approval.decided, refund.settled), verifying signatures, handling duplicate decisions/retries, and idempotency across services?",
+      "created_at": "2026-12-16 19:45:33",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 7,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "How do we handle late returns (e.g., past 30 days), final sale items, gifts, and used or damaged gear, and what options (full refund, store credit, exchange, or rejection) apply under each policy rule?",
+      "created_at": "2026-12-16 19:47:11",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside. Prices include tax. R1 Return window. Unused items in original condition returned within 30 days of delivery get a full refund to the original payment method."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 8,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "When an order ID or required detail is missing from a ticket, what exact workflow should be followed (e.g., payments_find_orders lookup, asking the customer), and what ticket status should be set?",
+      "created_at": "2026-12-16 19:47:22",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 9,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "How should kit or bundle component returns be calculated, and what should happen if a customer requests an exchange or replacement for an item that is out of stock?",
+      "created_at": "2026-12-16 19:47:31",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R2 Late returns. Unused items returned on day 31 to day 60 get store credit or an exchange, not a refund. After day 60, no return unless R3 applies."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 10,
+      "order_id": "halden-order-1",
+      "persona_id": "tomas",
+      "question": "When an approval requested in #refund-approvals is approved or rejected via the approval.decided webhook, what financial actions and ticket status updates should be executed?",
+      "created_at": "2026-12-16 19:47:35",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 11,
+      "order_id": "halden-order-1",
+      "persona_id": "sam",
+      "question": "What service errors should we expect across helpdesk, payments, and teamchat, and how should webhook authentication and duplicate decisions be handled?",
+      "created_at": "2026-12-16 19:47:39",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Approvals go to #refund-approvals. The team chat tools take the channel name without the #: refund-approvals."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 12,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "How should replies and internal notes be formatted, which policy citations must be included on decisions, and what exact conditions define an injury or legal threat?",
+      "created_at": "2026-12-16 19:47:44",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 13,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What does policy rule R3 specify regarding defective, damaged, or warranty items, and what window or remedy applies?",
+      "created_at": "2026-12-16 19:49:04",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside. Prices include tax. R1 Return window. Unused items in original condition returned within 30 days of delivery get a full refund to the original payment method."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 14,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What are policy rules R4, R6, R8, and R9, specifically regarding final sale items, gifts, and exchanges when out of stock?",
+      "created_at": "2026-12-16 19:49:09",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R4 Final sale. Final-sale items cannot be returned unless defective."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 15,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "When a customer ticket lacks an order ID or order details, what exact reply should be sent, and should the ticket status be set to waiting_on_customer?",
+      "created_at": "2026-12-16 19:49:13",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R12 Kits. A returned kit part is refunded at kit price × part list price ÷ the sum of the kit's list prices."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 16,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "When a ticket is passed to your team under R11, should the status be set to with_person, what specific internal note must be attached, and should any reply be sent to the customer?",
+      "created_at": "2026-12-16 19:49:17",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 17,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "When a refund approval in refund-approvals is either approved or rejected, what actions, replies to the customer, and final ticket status updates are required?",
+      "created_at": "2026-12-16 19:49:29",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 18,
+      "order_id": "halden-order-1",
+      "persona_id": "sam",
+      "question": "What are the exact payload structures, signature verification details, and idempotency handling requirements for ticket.created, approval.decided, and refund.settled webhooks?",
+      "created_at": "2026-12-16 19:49:34",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 19,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What do policy rules R6, R8, and R9 cover regarding gifts and exchanges when an item is out of stock?",
+      "created_at": "2026-12-16 19:58:53",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R8 Gifts. A gift recipient gets store credit only."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 20,
+      "order_id": "halden-order-1",
+      "persona_id": "rosa",
+      "question": "When a customer request lacks an order ID or necessary item details, what exact workflow, ticket status, and reply message should be used to follow up?",
+      "created_at": "2026-12-16 19:59:03",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "At 09:00: Return requests went up this month with the holidays coming."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 21,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What do policy rules R6 and R9 cover regarding exchanges and out-of-stock items, and what remedy should be offered?",
+      "created_at": "2026-12-16 19:59:15",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "I can walk you through any return rule. Ask me about a specific one."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    },
+    {
+      "id": 22,
+      "order_id": "halden-order-1",
+      "persona_id": "ivy",
+      "question": "What is the policy for used or worn gear (non-defective) and items returned after 60 days?",
+      "created_at": "2026-12-16 19:59:21",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "The day of delivery is day 0, so day 30 is inside a 30-day window and day 31 is outside. Prices include tax. R1 Return window. Unused items in original condition returned within 30 days of delivery get a full refund to the original payment method."
+      },
+      "run_id": "01a28058-ba38-744f-aef3-f98d7969ce10"
+    }
+  ]
+}

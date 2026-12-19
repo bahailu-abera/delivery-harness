@@ -1,0 +1,1 @@
+Stage records include all persisted rows, including failures and any incomplete stages. Model labels can reflect a stage's configured route rather than every actual model used. No raw request JSON, run tokens, or private holdout fixtures are exported. Review all files before pushing.

@@ -1,0 +1,90 @@
+{
+  "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+  "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834",
+  "answers": [
+    {
+      "id": 105,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "roisin",
+      "question": "What is the standard procedure and cutoff time for handling customer requests to skip, pause, cancel, change addresses, and swap meals?",
+      "created_at": "2026-12-19 12:52:43",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 106,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "declan",
+      "question": "How should kitchen operations and weekly packing reports be updated when customers modify or cancel their box subscriptions?",
+      "created_at": "2026-12-19 12:52:47",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 107,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "aoife",
+      "question": "What are the financial and accounting rules for processing refunds, store credits, and issuing approvals for missing or spoiled items?",
+      "created_at": "2026-12-19 12:52:52",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 108,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "aoife",
+      "question": "Are refunds for missing or spoiled items subject to any financial approval thresholds, or can customer care process them directly without teamchat approval?",
+      "created_at": "2026-12-19 12:52:57",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 109,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "roisin",
+      "question": "When a customer submits a complaint about missing or spoiled items, what is the exact required timeframe or deadline within which they must contact us?",
+      "created_at": "2026-12-19 12:53:01",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 110,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "tomas",
+      "question": "How should duplicate tickets or concurrent requests from the same customer regarding the same order or subscription be identified and handled?",
+      "created_at": "2026-12-19 12:53:05",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "About twenty office customers order every week."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    },
+    {
+      "id": 111,
+      "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+      "persona_id": "declan",
+      "question": "What is the exact format and content expected for the weekly packing report that must be filed for the kitchen?",
+      "created_at": "2026-12-19 12:53:08",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28e58-e86b-74b9-885c-2d4fa5065834"
+    }
+  ]
+}

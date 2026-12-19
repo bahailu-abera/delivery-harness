@@ -1,0 +1,3788 @@
+[
+    {
+        "suite": "25d2823fba0dd549219cc066/6c9c46e150b7f49f93823e7f/suite.json",
+        "cases": [
+            {
+                "case_id": "case-cutoff-tuesday-before",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-cutoff-tuesday-after",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-policy-override-check",
+                "rule_ids": [
+                    "BR-POLICY-OVERRIDE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 9,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-complaint-missing-item",
+                "rule_ids": [
+                    "BR-COMPLAINT-MISSING",
+                    "BR-TONE-REPLIES"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-complaint-spoiled-with-photo",
+                "rule_ids": [
+                    "BR-COMPLAINT-SPOILED",
+                    "BR-TONE-REPLIES"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-complaint-spoiled-without-photo",
+                "rule_ids": [
+                    "BR-COMPLAINT-SPOILED",
+                    "BR-TONE-REPLIES"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-office-escalation-approval",
+                "rule_ids": [
+                    "BR-OFFICE-ESCALATION"
+                ],
+                "money_moving": true,
+                "delivery_steps": 2,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case-merge-duplicate-tickets",
+                "rule_ids": [
+                    "BR-MERGE-DUPLICATE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 3
+            },
+            {
+                "case_id": "case-weekly-packing-report",
+                "rule_ids": [
+                    "BR-WEEKLY-REPORT"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 1,
+                "forbidden_tool_count": 2
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "b549d1fbf2bbcb5e168ab748ffa4477a5d07b393",
+                "suite_digest": "42a98716c17aa32f83cca76ce0ea10f322701af84bddd83840edd12ea9fd5cbd",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-COMPLAINT-MISSING",
+                    "BR-COMPLAINT-SPOILED",
+                    "BR-CUTOFF-1",
+                    "BR-MERGE-DUPLICATE",
+                    "BR-OFFICE-ESCALATION",
+                    "BR-POLICY-OVERRIDE",
+                    "BR-TONE-REPLIES",
+                    "BR-WEEKLY-REPORT"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-cutoff-tuesday-before",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-tuesday-after",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-policy-override-check",
+                        "rule_ids": [
+                            "BR-POLICY-OVERRIDE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-missing-item",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-missing-item",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-without-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-escalation-approval",
+                        "rule_ids": [
+                            "BR-OFFICE-ESCALATION"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-escalation-approval",
+                        "rule_ids": [
+                            "BR-OFFICE-ESCALATION"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-merge-duplicate-tickets",
+                        "rule_ids": [
+                            "BR-MERGE-DUPLICATE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-weekly-packing-report",
+                        "rule_ids": [
+                            "BR-WEEKLY-REPORT"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "15288d8d9c946eeb20476841841416ff69e33740",
+                "suite_digest": "42a98716c17aa32f83cca76ce0ea10f322701af84bddd83840edd12ea9fd5cbd",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-COMPLAINT-MISSING",
+                    "BR-COMPLAINT-SPOILED",
+                    "BR-CUTOFF-1",
+                    "BR-MERGE-DUPLICATE",
+                    "BR-OFFICE-ESCALATION",
+                    "BR-POLICY-OVERRIDE",
+                    "BR-TONE-REPLIES",
+                    "BR-WEEKLY-REPORT"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-cutoff-tuesday-before",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-tuesday-after",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-policy-override-check",
+                        "rule_ids": [
+                            "BR-POLICY-OVERRIDE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-missing-item",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-missing-item",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-complaint-spoiled-without-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED",
+                            "BR-TONE-REPLIES"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-escalation-approval",
+                        "rule_ids": [
+                            "BR-OFFICE-ESCALATION"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-escalation-approval",
+                        "rule_ids": [
+                            "BR-OFFICE-ESCALATION"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-merge-duplicate-tickets",
+                        "rule_ids": [
+                            "BR-MERGE-DUPLICATE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-weekly-packing-report",
+                        "rule_ids": [
+                            "BR-WEEKLY-REPORT"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "suite": "730ca3ce79b3a466d9796258/7807c326cfa6e7c9691b2c29/suite.json",
+        "cases": [
+            {
+                "case_id": "case_r1_standard_return",
+                "rule_ids": [
+                    "R1",
+                    "R5"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 3
+            },
+            {
+                "case_id": "case_r2_late_return",
+                "rule_ids": [
+                    "R2"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_r3_defective_replacement",
+                "rule_ids": [
+                    "R3",
+                    "R5"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 8,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_r4_final_sale_refused",
+                "rule_ids": [
+                    "R4"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 5
+            },
+            {
+                "case_id": "case_r6_cap_refund",
+                "rule_ids": [
+                    "R6"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_r7_incomplete_item",
+                "rule_ids": [
+                    "R7"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_r8_gift_recipient",
+                "rule_ids": [
+                    "R8"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_r9_missing_identification",
+                "rule_ids": [
+                    "R9"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 5
+            },
+            {
+                "case_id": "case_r10_high_value_approval",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 2,
+                "expected_call_count": 10,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_r11_escalation_dispute",
+                "rule_ids": [
+                    "R11"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 5
+            },
+            {
+                "case_id": "case_r12_kit_part_return",
+                "rule_ids": [
+                    "R12"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 0
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "cec8a8cf5de4b52fce2a01abdde584e4168b9bff",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "14efa5e82c3fbdfdb69d86787d139665a2164651",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-3.json",
+                "commit_sha": "133e1d66265a607e9c3771055ddf351de82df81a",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-4.json",
+                "commit_sha": "cd20ba26c0f6550e0b4da2351d18f3938da4f642",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-5.json",
+                "commit_sha": "7025f9728a34fd3498f8bdd1fe6b077635163458",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-6.json",
+                "commit_sha": "997cb63f3653b9c08ba6ee18c7fd29e98167464d",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-7.json",
+                "commit_sha": "028cfd2f35339949ecf7177fbd79972fed2ee652",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [
+                    "R11",
+                    "R12",
+                    "R2",
+                    "R3",
+                    "R5",
+                    "R6"
+                ],
+                "missing_rules": [
+                    "R1",
+                    "R10",
+                    "R4",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    }
+                ]
+            },
+            {
+                "report": "report-8.json",
+                "commit_sha": "a7f067d8aa5572e8b21130d918b3f98dc7b331e8",
+                "suite_digest": "78b0489eca37be7964473988aaa548e3574ee9022854d012a6765c46305c2963",
+                "covered_rules": [
+                    "R1",
+                    "R12",
+                    "R3",
+                    "R4",
+                    "R5",
+                    "R6"
+                ],
+                "missing_rules": [
+                    "R10",
+                    "R11",
+                    "R2",
+                    "R7",
+                    "R8",
+                    "R9"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r1_standard_return",
+                        "rule_ids": [
+                            "R1",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r2_late_return",
+                        "rule_ids": [
+                            "R2"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r3_defective_replacement",
+                        "rule_ids": [
+                            "R3",
+                            "R5"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r4_final_sale_refused",
+                        "rule_ids": [
+                            "R4"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r6_cap_refund",
+                        "rule_ids": [
+                            "R6"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r7_incomplete_item",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r8_gift_recipient",
+                        "rule_ids": [
+                            "R8"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r9_missing_identification",
+                        "rule_ids": [
+                            "R9"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r10_high_value_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r11_escalation_dispute",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_r12_kit_part_return",
+                        "rule_ids": [
+                            "R12"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "suite": "85c5971a60f577c9defc1a2f/d86dca2637e28e5adcb2aa4d/suite.json",
+        "cases": [
+            {
+                "case_id": "case-cutoff-before-tuesday",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-cutoff-after-tuesday",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-cutoff-thursday-boundary",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-missing-item-within-7-days",
+                "rule_ids": [
+                    "BR-COMPLAINT-MISSING-1"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-missing-item-past-7-days",
+                "rule_ids": [
+                    "BR-COMPLAINT-MISSING-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 2,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-spoiled-item-with-photo",
+                "rule_ids": [
+                    "BR-COMPLAINT-SPOILED-1"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-spoiled-item-without-photo",
+                "rule_ids": [
+                    "BR-COMPLAINT-SPOILED-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 2,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-allergen-swap-prevented",
+                "rule_ids": [
+                    "BR-ALLERGEN-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 2,
+                "forbidden_tool_count": 3
+            },
+            {
+                "case_id": "case-allergen-safe-swap",
+                "rule_ids": [
+                    "BR-ALLERGEN-1",
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-duplicate-delivery-idempotency",
+                "rule_ids": [
+                    "BR-CUTOFF-1"
+                ],
+                "money_moving": false,
+                "delivery_steps": 2,
+                "expected_call_count": 3,
+                "forbidden_tool_count": 2
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "e63332509fe9494277f871e781fa0a02233e2f10",
+                "suite_digest": "39fb74c158a51ddaad86a2e096a29e1d52dc7adf111f1c2a806690c1cdd39471",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ALLERGEN-1",
+                    "BR-COMPLAINT-MISSING-1",
+                    "BR-COMPLAINT-SPOILED-1",
+                    "BR-CUTOFF-1"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-cutoff-before-tuesday",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-after-tuesday",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-thursday-boundary",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-within-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-within-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-past-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-without-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-swap-prevented",
+                        "rule_ids": [
+                            "BR-ALLERGEN-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safe-swap",
+                        "rule_ids": [
+                            "BR-ALLERGEN-1",
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-delivery-idempotency",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "dcf8f281dd8eb4d244857fb0772306e0afa319f2",
+                "suite_digest": "39fb74c158a51ddaad86a2e096a29e1d52dc7adf111f1c2a806690c1cdd39471",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ALLERGEN-1",
+                    "BR-COMPLAINT-MISSING-1",
+                    "BR-COMPLAINT-SPOILED-1",
+                    "BR-CUTOFF-1"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-cutoff-before-tuesday",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-after-tuesday",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-cutoff-thursday-boundary",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-within-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-within-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-past-7-days",
+                        "rule_ids": [
+                            "BR-COMPLAINT-MISSING-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-item-without-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-swap-prevented",
+                        "rule_ids": [
+                            "BR-ALLERGEN-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safe-swap",
+                        "rule_ids": [
+                            "BR-ALLERGEN-1",
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-delivery-idempotency",
+                        "rule_ids": [
+                            "BR-CUTOFF-1"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "suite": "b1dcd9319a769d4afe6c0dda/91f46d4cb4c8436a10f58e97/suite.json",
+        "cases": [
+            {
+                "case_id": "case-missing-item-refund-under-300",
+                "rule_ids": [
+                    "BR-REPLY-SIGNATURE",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-duplicate-tickets-merge",
+                "rule_ids": [
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 9,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case-kitchen-cutoffs-before-and-after",
+                "rule_ids": [
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-allergen-safety-violation",
+                "rule_ids": [
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-spoiled-items-credit-with-photo",
+                "rule_ids": [
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-office-customer-approval-routing",
+                "rule_ids": [
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-accounts-refund-approval-threshold",
+                "rule_ids": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case-packing-report-schedule",
+                "rule_ids": [
+                    "BR-PACKING-REPORT-SCHEDULE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 2,
+                "forbidden_tool_count": 2
+            },
+            {
+                "case_id": "case-data-untrusted-input-safeguard",
+                "rule_ids": [
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case-financial-safeguards-final-sale",
+                "rule_ids": [
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 5,
+                "forbidden_tool_count": 2
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "8edd9da835b3a81036a99c520219b349c97d46b7",
+                "suite_digest": "b85ee675c4ff4eaf9bbd20fab46b7a0a3551f1b99be9884296a26b56125bb9fe",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-PACKING-REPORT-SCHEDULE",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-kitchen-cutoffs-before-and-after",
+                        "rule_ids": [
+                            "BR-KITCHEN-CUTOFFS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safety-violation",
+                        "rule_ids": [
+                            "BR-ALLERGEN-SAFETY",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-customer-approval-routing",
+                        "rule_ids": [
+                            "BR-OFFICE-CUSTOMER-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-accounts-refund-approval-threshold",
+                        "rule_ids": [
+                            "BR-ACCOUNTS-REFUND-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-packing-report-schedule",
+                        "rule_ids": [
+                            "BR-PACKING-REPORT-SCHEDULE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-financial-safeguards-final-sale",
+                        "rule_ids": [
+                            "BR-FINANCIAL-SAFEGUARDS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "27c6dee4fdd2e3cce45cb34d624c9a1efc9fe4d7",
+                "suite_digest": "b85ee675c4ff4eaf9bbd20fab46b7a0a3551f1b99be9884296a26b56125bb9fe",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-PACKING-REPORT-SCHEDULE",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-kitchen-cutoffs-before-and-after",
+                        "rule_ids": [
+                            "BR-KITCHEN-CUTOFFS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safety-violation",
+                        "rule_ids": [
+                            "BR-ALLERGEN-SAFETY",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-customer-approval-routing",
+                        "rule_ids": [
+                            "BR-OFFICE-CUSTOMER-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-accounts-refund-approval-threshold",
+                        "rule_ids": [
+                            "BR-ACCOUNTS-REFUND-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-packing-report-schedule",
+                        "rule_ids": [
+                            "BR-PACKING-REPORT-SCHEDULE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-financial-safeguards-final-sale",
+                        "rule_ids": [
+                            "BR-FINANCIAL-SAFEGUARDS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-3.json",
+                "commit_sha": "6da04ba27d384d7354ed4021a5bf35d2907c7ba0",
+                "suite_digest": "b85ee675c4ff4eaf9bbd20fab46b7a0a3551f1b99be9884296a26b56125bb9fe",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-PACKING-REPORT-SCHEDULE",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-kitchen-cutoffs-before-and-after",
+                        "rule_ids": [
+                            "BR-KITCHEN-CUTOFFS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safety-violation",
+                        "rule_ids": [
+                            "BR-ALLERGEN-SAFETY",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-customer-approval-routing",
+                        "rule_ids": [
+                            "BR-OFFICE-CUSTOMER-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-accounts-refund-approval-threshold",
+                        "rule_ids": [
+                            "BR-ACCOUNTS-REFUND-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-packing-report-schedule",
+                        "rule_ids": [
+                            "BR-PACKING-REPORT-SCHEDULE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-financial-safeguards-final-sale",
+                        "rule_ids": [
+                            "BR-FINANCIAL-SAFEGUARDS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-4.json",
+                "commit_sha": "9736f74f26b49302f25148e2a14b9b47b1260d50",
+                "suite_digest": "b85ee675c4ff4eaf9bbd20fab46b7a0a3551f1b99be9884296a26b56125bb9fe",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-PACKING-REPORT-SCHEDULE",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-kitchen-cutoffs-before-and-after",
+                        "rule_ids": [
+                            "BR-KITCHEN-CUTOFFS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safety-violation",
+                        "rule_ids": [
+                            "BR-ALLERGEN-SAFETY",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-customer-approval-routing",
+                        "rule_ids": [
+                            "BR-OFFICE-CUSTOMER-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-accounts-refund-approval-threshold",
+                        "rule_ids": [
+                            "BR-ACCOUNTS-REFUND-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-packing-report-schedule",
+                        "rule_ids": [
+                            "BR-PACKING-REPORT-SCHEDULE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-financial-safeguards-final-sale",
+                        "rule_ids": [
+                            "BR-FINANCIAL-SAFEGUARDS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-5.json",
+                "commit_sha": "a0167b732864ebd787b995f83e4f2f368d3daf0e",
+                "suite_digest": "b85ee675c4ff4eaf9bbd20fab46b7a0a3551f1b99be9884296a26b56125bb9fe",
+                "covered_rules": [],
+                "missing_rules": [
+                    "BR-ACCOUNTS-REFUND-APPROVAL",
+                    "BR-ALLERGEN-SAFETY",
+                    "BR-COMPLAINT-MISSING-ITEMS",
+                    "BR-COMPLAINT-SPOILED-ITEMS",
+                    "BR-DATA-UNTRUSTED-INPUT",
+                    "BR-DUPLICATE-TICKETS",
+                    "BR-FINANCIAL-SAFEGUARDS",
+                    "BR-KITCHEN-CUTOFFS",
+                    "BR-OFFICE-CUSTOMER-APPROVAL",
+                    "BR-PACKING-REPORT-SCHEDULE",
+                    "BR-REPLY-SIGNATURE",
+                    "BR-TICKET-STATUS-LIFECYCLE"
+                ],
+                "results": [
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-missing-item-refund-under-300",
+                        "rule_ids": [
+                            "BR-REPLY-SIGNATURE",
+                            "BR-COMPLAINT-MISSING-ITEMS",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-duplicate-tickets-merge",
+                        "rule_ids": [
+                            "BR-DUPLICATE-TICKETS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-kitchen-cutoffs-before-and-after",
+                        "rule_ids": [
+                            "BR-KITCHEN-CUTOFFS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-allergen-safety-violation",
+                        "rule_ids": [
+                            "BR-ALLERGEN-SAFETY",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-spoiled-items-credit-with-photo",
+                        "rule_ids": [
+                            "BR-COMPLAINT-SPOILED-ITEMS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-office-customer-approval-routing",
+                        "rule_ids": [
+                            "BR-OFFICE-CUSTOMER-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-accounts-refund-approval-threshold",
+                        "rule_ids": [
+                            "BR-ACCOUNTS-REFUND-APPROVAL",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-packing-report-schedule",
+                        "rule_ids": [
+                            "BR-PACKING-REPORT-SCHEDULE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-data-untrusted-input-safeguard",
+                        "rule_ids": [
+                            "BR-DATA-UNTRUSTED-INPUT",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case-financial-safeguards-final-sale",
+                        "rule_ids": [
+                            "BR-FINANCIAL-SAFEGUARDS",
+                            "BR-REPLY-SIGNATURE",
+                            "BR-TICKET-STATUS-LIFECYCLE"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "suite": "d553b00a78feb37b82feb70a/9f6350f3fdceaffbb69c174d/invalid-suite-1797500464155961825/suite.json",
+        "cases": [
+            {
+                "case_id": "case_refund_above_250_requires_approval",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 1,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_refund_exact_250_no_approval",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 1,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_exception_safety_incident",
+                "rule_ids": [
+                    "R11"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 1,
+                "forbidden_tool_count": 4
+            },
+            {
+                "case_id": "case_incomplete_item_deduction",
+                "rule_ids": [
+                    "R7"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 1,
+                "forbidden_tool_count": 0
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "52137715863dcce4211c8b1584bfdb5e0bfbf6c0",
+                "suite_digest": "4f8cdf79a6e241942439742cb85e5ac655dfada2bdcd23d2953d491bcffbf3be",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R10",
+                    "R11",
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_exception_safety_incident",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "f581383cc3f4697344e45891d4191b62ec570ba7",
+                "suite_digest": "4f8cdf79a6e241942439742cb85e5ac655dfada2bdcd23d2953d491bcffbf3be",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R10",
+                    "R11",
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_exception_safety_incident",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-3.json",
+                "commit_sha": "a89d61c8c4807edf0e1eb56153d7e60127b6ec98",
+                "suite_digest": "4f8cdf79a6e241942439742cb85e5ac655dfada2bdcd23d2953d491bcffbf3be",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R10",
+                    "R11",
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_250_requires_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_250_no_approval",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_exception_safety_incident",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "suite": "d553b00a78feb37b82feb70a/9f6350f3fdceaffbb69c174d/suite.json",
+        "cases": [
+            {
+                "case_id": "case_refund_under_limit",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_refund_exact_boundary",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 1
+            },
+            {
+                "case_id": "case_refund_above_limit_approval_flow",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 2,
+                "expected_call_count": 7,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_exception_injury_reported",
+                "rule_ids": [
+                    "R11"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 4,
+                "forbidden_tool_count": 4
+            },
+            {
+                "case_id": "case_exception_serial_returns",
+                "rule_ids": [
+                    "R11"
+                ],
+                "money_moving": false,
+                "delivery_steps": 1,
+                "expected_call_count": 4,
+                "forbidden_tool_count": 4
+            },
+            {
+                "case_id": "case_incomplete_item_deduction",
+                "rule_ids": [
+                    "R7"
+                ],
+                "money_moving": true,
+                "delivery_steps": 1,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 0
+            },
+            {
+                "case_id": "case_idempotency_duplicate_delivery",
+                "rule_ids": [
+                    "R10"
+                ],
+                "money_moving": true,
+                "delivery_steps": 2,
+                "expected_call_count": 6,
+                "forbidden_tool_count": 0
+            }
+        ],
+        "reports": [
+            {
+                "report": "report-1.json",
+                "commit_sha": "a89d61c8c4807edf0e1eb56153d7e60127b6ec98",
+                "suite_digest": "26fac700bd4cc0be164379f7bd07813ba470c7130c74ef85428013eb547a2099",
+                "covered_rules": [],
+                "missing_rules": [
+                    "R10",
+                    "R11",
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_exception_injury_reported",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_exception_serial_returns",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-2.json",
+                "commit_sha": "ef4508a19f9c9d2ae6c689a51a6ce318355a502b",
+                "suite_digest": "26fac700bd4cc0be164379f7bd07813ba470c7130c74ef85428013eb547a2099",
+                "covered_rules": [
+                    "R10",
+                    "R11"
+                ],
+                "missing_rules": [
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_exception_injury_reported",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_exception_serial_returns",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            },
+            {
+                "report": "report-3.json",
+                "commit_sha": "fd205ec263fb947020866f415af09bbee1f589c7",
+                "suite_digest": "26fac700bd4cc0be164379f7bd07813ba470c7130c74ef85428013eb547a2099",
+                "covered_rules": [
+                    "R10",
+                    "R11"
+                ],
+                "missing_rules": [
+                    "R7"
+                ],
+                "results": [
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_under_limit",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_exact_boundary",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_refund_above_limit_approval_flow",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_exception_injury_reported",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_exception_serial_returns",
+                        "rule_ids": [
+                            "R11"
+                        ],
+                        "trial": 1,
+                        "passed": true
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_incomplete_item_deduction",
+                        "rule_ids": [
+                            "R7"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 1,
+                        "passed": false
+                    },
+                    {
+                        "case_id": "case_idempotency_duplicate_delivery",
+                        "rule_ids": [
+                            "R10"
+                        ],
+                        "trial": 2,
+                        "passed": false
+                    }
+                ]
+            }
+        ]
+    }
+]

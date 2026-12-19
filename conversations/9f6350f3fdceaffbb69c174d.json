@@ -1,0 +1,294 @@
+{
+  "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+  "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21",
+  "answers": [
+    {
+      "id": 23,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What is the specific team chat channel name where refund approvals should be posted, and what is the exact monetary approval limit threshold above which team approval is required?",
+      "created_at": "2026-12-17 07:26:10",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 24,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What specific criteria determine whether a return request is considered 'odd' or exceptional and must be passed directly to your customer operations team instead of being automatically handled?",
+      "created_at": "2026-12-17 07:26:14",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 25,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "tomas",
+      "question": "When requesting an approval in team chat, what specific format should the approval request message follow, and how should asynchronous webhook events for approval decisions and refund settlements be processed?",
+      "created_at": "2026-12-17 07:26:18",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 26,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What standard templates or phrasing guidelines should the software use when replying to customers, especially when asking for missing information or explaining decisions citing policy sections?",
+      "created_at": "2026-12-17 07:26:22",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 27,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "sam",
+      "question": "What specific idempotency and retry behaviors are expected when handling potential service failures or duplicate team chat decisions and webhook events?",
+      "created_at": "2026-12-17 07:26:26",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 28,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What are the exact return window limits, condition requirements, and policies regarding exchanges, store credit, and shipping fee refunds as documented in the official return policy?",
+      "created_at": "2026-12-17 07:26:31",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 29,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What is the exact return window timeframe (e.g. 30 days, 60 days) from the delivered date within which items must be returned?",
+      "created_at": "2026-12-17 07:26:40",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "At 09:00: Return requests went up this month with the holidays coming."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 30,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What are the exact condition requirements for returned items, and are return shipping fees refunded under certain circumstances?",
+      "created_at": "2026-12-17 07:26:44",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 31,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "tomas",
+      "question": "What specific team chat channel name should be used for posting refund approval requests, and what message format or details are required?",
+      "created_at": "2026-12-17 07:26:49",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 32,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What specific phrasing or templates should be used when asking customers for missing information or citing policy sections in replies?",
+      "created_at": "2026-12-17 07:26:54",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 33,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "sam",
+      "question": "What specific retry and error-handling behavior or idempotency practices are expected for asynchronous webhook events and duplicate events?",
+      "created_at": "2026-12-17 07:26:58",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 34,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What is the exact return window timeframe in days from the delivered date within which items must be returned according to the official policy?",
+      "created_at": "2026-12-17 07:27:15",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "At 09:00: Return requests went up this month with the holidays coming."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 35,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "Are shipping fees refunded when an item is returned, and under what specific conditions?",
+      "created_at": "2026-12-17 07:27:19",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 36,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What is the exact return window in days from the delivery date for standard returns, and what is the policy on refunding initial shipping fees?",
+      "created_at": "2026-12-17 07:32:54",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 37,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "tomas",
+      "question": "What is the exact channel name in team chat where refund approvals above $250 must be posted?",
+      "created_at": "2026-12-17 07:32:59",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 38,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What specific template or wording should be used when asking a customer for missing information on an incomplete return?",
+      "created_at": "2026-12-17 07:33:05",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 39,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "Could you please clarify the exact return window timeframe in days from the delivered date, and whether initial shipping fees are refunded for standard returns?",
+      "created_at": "2026-12-17 07:33:16",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 40,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What exact wording or template should be used when asking customers for missing information or order details on incomplete return requests?",
+      "created_at": "2026-12-17 07:33:20",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 41,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "Could you please tell me the exact return window in days from the delivered date permitted for returns, and whether initial shipping fees are refunded on returns?",
+      "created_at": "2026-12-17 07:33:27",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 42,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What is the exact wording or message template to send customers when critical information like order ID or return details is missing?",
+      "created_at": "2026-12-17 07:33:32",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 43,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What are the policy rules regarding the return window in days, condition of items, exchanges, store credit, and refunding shipping fees as defined in the official policy pages?",
+      "created_at": "2026-12-17 07:33:42",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 44,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "ivy",
+      "question": "What exact wording, response template, or instructions should be sent to customers when order details or required information are missing from their request?",
+      "created_at": "2026-12-17 07:33:46",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R7 Incomplete returns. An item returned without parts it was sold with gets a 15% deduction on that item."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 45,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "What are the specific policy rules and return window days, condition requirements, and shipping fee refund rules documented in the policy pages?",
+      "created_at": "2026-12-17 07:33:53",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    },
+    {
+      "id": 46,
+      "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+      "persona_id": "rosa",
+      "question": "Are shipping fees refunded on returns, and under what specific conditions according to company policy?",
+      "created_at": "2026-12-17 07:33:57",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "About 400 return and refund requests a week."
+      },
+      "run_id": "01a282e4-aed3-7194-9fe0-16597009cd21"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "exported_utc": "2026-12-19T20:26:56.701772+00:00",
+  "harness_source_commit": "4a34752b7e807b13da1f165b2fe07ddbc870a701",
+  "scope": "local persisted database and selected artifacts; all orders including contract checks",
+  "raw_world_credentials_exported": false,
+  "review_required": true,
+  "counts": {
+    "runnable_orders": 9,
+    "stage_rows": 214,
+    "discovery_answers": 146,
+    "release_rows": 6,
+    "delivery_rows": 355,
+    "molds": 7,
+    "verification_report_files": 23
+  }
+}

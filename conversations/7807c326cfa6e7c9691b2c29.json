@@ -1,0 +1,78 @@
+{
+  "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+  "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b",
+  "answers": [
+    {
+      "id": 47,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "rosa",
+      "question": "Are there any specific operational workflows or SLAs for tickets that are handed over to your team (status 'with_person'), or how should my app notify your team besides team chat?",
+      "created_at": "2026-12-18 09:34:26",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    },
+    {
+      "id": 48,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "tomas",
+      "question": "Regarding rule R10, does the $250 approval threshold apply to individual line refunds/credits or to the cumulative total of a refund request across multiple lines?",
+      "created_at": "2026-12-18 09:34:30",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "R10 Approval. Any single refund or credit above $250 waits for approval in #refund-approvals. $250 exactly does not."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    },
+    {
+      "id": 49,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "ivy",
+      "question": "When a customer's request lacks an order number or matching email (Rule R9), should our automated reply ask them for this information and place the ticket into 'waiting_on_customer' status?",
+      "created_at": "2026-12-18 09:34:33",
+      "answer": {
+        "persona_id": "ivy",
+        "reply": "R9 Identification. A return needs an order number or an email that matches the order. Without either, ask the customer and take no other action."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    },
+    {
+      "id": 50,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "sam",
+      "question": "How should our application handle transient network failures or service errors when calling external payments or helpdesk tools, and what retry policies or circuit breakers are expected?",
+      "created_at": "2026-12-18 09:34:39",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "The help desk sometimes returns 503 (service_unavailable), so retry: wait a moment and repeat the same call with the same idempotency key."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    },
+    {
+      "id": 51,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "rosa",
+      "question": "Can you clarify the exact conditions under which a return should be categorized as 'Hand to a person' (Rule R11) versus being handled fully automatically?",
+      "created_at": "2026-12-18 09:34:43",
+      "answer": {
+        "persona_id": "rosa",
+        "reply": "R11 Hand to a person. An injury or safety incident; a legal threat; an open payment dispute; more than 3 returns by the same customer in the last 90 days. Those tickets come to my team: pass them to a person and make no refund decision."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    },
+    {
+      "id": 52,
+      "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+      "persona_id": "sam",
+      "question": "Since the team chat component notes potential duplicate decisions under fault conditions, how should our application ensure idempotency and handle duplicate incoming webhooks or retried requests?",
+      "created_at": "2026-12-18 09:34:47",
+      "answer": {
+        "persona_id": "sam",
+        "reply": "Put an idempotency key on every money call (refund, credit, exchange, replacement, label), so a retry never pays twice."
+      },
+      "run_id": "01a28876-e553-7798-a2bb-6bcb54d4c24b"
+    }
+  ]
+}

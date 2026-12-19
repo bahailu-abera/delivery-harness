@@ -1,0 +1,630 @@
+{
+  "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+  "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7",
+  "answers": [
+    {
+      "id": 53,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "What are the exact operational rules and ticket statuses (open, pending, solved, closed) for each request type: skip, pause, cancel, address change, meal swap, and missing/spoiled complaints? How and when should we reply to customers?",
+      "created_at": "2026-12-19 08:31:51",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 54,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "How should duplicate customer tickets be identified and merged, and what is the policy when a request arrives after the cutoff or for orders marked final_sale or gift_card?",
+      "created_at": "2026-12-19 08:31:54",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Customers often complain twice about the same box. Merge the second ticket into the first and act once."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 55,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "What are the exact order cutoffs for modifications (skips, pauses, swaps, address changes, cancellations), and what specific format and data are required for the Monday 09:00 weekly packing report?",
+      "created_at": "2026-12-19 08:31:57",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 56,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "How should meal swaps be validated against customer allergens or meal availability, and what should the system do if a requested swap conflicts with registered allergens?",
+      "created_at": "2026-12-19 08:32:00",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Never swap a meal into one that contains an allergen the subscription declares. If the only swap would, refuse the swap and tell the customer."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 57,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "What are the rules and calculation methods for issuing refunds versus store credit for missing or spoiled items? What approval thresholds apply, which teamchat channel is used, and when is an approval webhook awaited?",
+      "created_at": "2026-12-19 08:32:04",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 58,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "tomas",
+      "question": "What specific account management responsibilities or approval workflows do you handle for office/corporate accounts versus standard consumer subscriptions?",
+      "created_at": "2026-12-19 08:32:07",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 59,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "For kitchen_file_packing_report due Monday 09:00, what is the exact expected format for the week parameter (e.g., '2026-W11'), and what specific data or summary format is required?",
+      "created_at": "2026-12-19 08:33:36",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 60,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "What is the expected format of the 'week' and 'until_week' parameters in subscription_skip and subscription_pause, and how does the cutoff affect which week is skipped or paused?",
+      "created_at": "2026-12-19 08:33:39",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 61,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "For non-office orders, what is the approval threshold for refunds or credits before requesting approval in team chat, which channel should be used, and can orders marked final_sale or gift_card be refunded?",
+      "created_at": "2026-12-19 08:33:43",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Refunds of €300.00 or more need my approval in #accounts before money moves."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 62,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "How is a meal's price calculated for refunds or store credit (e.g., is it order total divided by meal count, or a fixed amount per meal)?",
+      "created_at": "2026-12-19 08:33:46",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 63,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "What ticket statuses (open, pending, solved, closed) should be set at each stage (e.g., when awaiting approval, awaiting a photo, or after completing a change/refund)?",
+      "created_at": "2026-12-19 08:33:49",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 64,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "tomas",
+      "question": "When an approval in #office-orders is approved or rejected, what actions should be taken on the ticket, and what should we reply to the customer if rejected?",
+      "created_at": "2026-12-19 08:33:52",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 65,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Can orders flagged as final_sale or paid via gift_card receive refunds or store credits, or are they strictly non-refundable?",
+      "created_at": "2026-12-19 08:36:14",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "At 09:00: Refunds and store credit both went up this month in the accounts."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 66,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "How is the meal price determined when refunding or crediting a missing or spoiled item—is there a fixed meal price, or is it calculated from the order total divided by meal count?",
+      "created_at": "2026-12-19 08:36:17",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "We want every customer sorted the same day. Ask me about anything specific."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 67,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "When waiting for a customer photo or an approval decision, should the ticket status be changed to pending? What status (solved or closed) should be set when the request is fully completed?",
+      "created_at": "2026-12-19 08:36:21",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 68,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "If an approval request is rejected in #accounts or #office-orders, what action should be taken on the ticket and what reply should be sent to the customer?",
+      "created_at": "2026-12-19 08:36:24",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 69,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Does issuing store credit have an approval threshold or require approval in #accounts, and does the 7-day limit from delivery strictly apply to complaints for missing or spoiled items?",
+      "created_at": "2026-12-19 08:36:28",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 70,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "What content and format are expected in the weekly packing report due Monday 09:00, and how should the week parameter be formatted?",
+      "created_at": "2026-12-19 08:36:32",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 71,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Please specify exactly how to calculate a meal's price for refunds/credits: Is there a per-meal price per subscription, a fixed price per order, or does the system provide this?",
+      "created_at": "2026-12-19 08:40:07",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "At 09:00: Refunds and store credit both went up this month in the accounts."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 72,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Can orders flagged as final_sale or paid via gift_card receive any refund or store credit, or are they strictly non-refundable?",
+      "created_at": "2026-12-19 08:40:13",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 73,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "Please specify the ticket status workflow: After a ticket arrives, when should we set status to pending (e.g., waiting for approval/photo)? When should we set it to solved or closed after the request is completed?",
+      "created_at": "2026-12-19 08:40:17",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 74,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "When an approval request in #accounts or #office-orders is rejected, what specific action should we take on the ticket, and what should we reply to the customer?",
+      "created_at": "2026-12-19 08:40:23",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 75,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Is there an approval threshold or required approval in #accounts for issuing store credit? Does the 7-day reporting limit for missing/spoiled items apply strictly to customers contacting us?",
+      "created_at": "2026-12-19 08:40:27",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 76,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "What specific format is required for the 'week' parameter in kitchen_file_packing_report (e.g., '2026-W11')? What specific summary data or format do you expect in the report summary text?",
+      "created_at": "2026-12-19 08:40:30",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 77,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Please provide the exact method for determining a meal's price when refunding missing items or crediting spoiled items: is there a fixed price per meal, a subscription-specific price, or a calculation from order total and meal count? Provide the exact amount or formula.",
+      "created_at": "2026-12-19 08:41:35",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 78,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Can orders flagged as final_sale or paid via gift_card be refunded or credited for missing or spoiled items? Please confirm the strict policy, any exceptions, and the action to take if a customer requests a refund on such an order.",
+      "created_at": "2026-12-19 08:41:39",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 79,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "For the Monday 09:00 kitchen_file_packing_report, what is the exact required format for the 'week' parameter (e.g., ISO week '2026-W11') and what specific data should be included in the summary text?",
+      "created_at": "2026-12-19 08:41:42",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 80,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "When an approval request (in #accounts or #office-orders) is rejected, what specific action should we take on the ticket (set status to solved/closed, reply to customer) and what is the exact wording or template for the customer reply?",
+      "created_at": "2026-12-19 08:41:46",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 81,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "Please specify the complete ticket status workflow: when a ticket arrives, when do we set status to 'pending' (e.g., awaiting approval/photo), and when do we set it to 'solved' or 'closed' after completing the request?",
+      "created_at": "2026-12-19 08:41:50",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 82,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Does issuing store credit require approval in #accounts? Is there a monetary threshold (e.g., €300) for store credit, and does the 7-day window for reporting missing/spoiled items apply strictly to store credit issuance?",
+      "created_at": "2026-12-19 08:41:54",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 83,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "What is the exact format required for the 'week' parameter in kitchen_file_packing_report (e.g., '2026-W11'), and what specific data (meal counts, skipped boxes, etc.) should be included in the summary text?",
+      "created_at": "2026-12-19 08:45:11",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 84,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Exactly how do we determine a meal's price for refunds or store credit? Is there a fixed per-meal amount, a subscription-specific price, or a calculation (order total / meal count)? Please provide the precise method.",
+      "created_at": "2026-12-19 08:45:15",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 85,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Please confirm the policy for orders flagged as final_sale or paid via gift_card: can they receive any refunds (card or store credit) for missing or spoiled items, or are they strictly non-refundable?",
+      "created_at": "2026-12-19 08:45:18",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 86,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "What is the specific ticket status workflow? After a ticket arrives, when exactly should we set status to 'pending' (e.g., awaiting approval, awaiting photo), and when should we set it to 'solved' or 'closed' after the request is fully completed?",
+      "created_at": "2026-12-19 08:45:21",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 87,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "If an approval request (in #accounts or #office-orders) is rejected, what specific action should we take on the ticket (e.g., set status, reply to customer) and what is the exact wording or template for the customer reply?",
+      "created_at": "2026-12-19 08:45:25",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 88,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Does issuing store credit require approval in #accounts? If so, what is the monetary threshold (€300 or other) for store credit that triggers approval, and does the 7-day window for reporting missing/spoiled items apply strictly to store credit issuance?",
+      "created_at": "2026-12-19 08:45:28",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 89,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Exactly how do you calculate a meal's price for refunds and store credit? Is there a lookup table, a fixed amount per subscription, or is it total order amount divided by number of meals? Please provide the exact method or formula.",
+      "created_at": "2026-12-19 08:45:47",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 90,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "What is the policy for orders flagged final_sale or paid by gift_card: can they receive refunds or store credit for missing or spoiled items? Are they strictly non-refundable or are there exceptions?",
+      "created_at": "2026-12-19 08:45:55",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 91,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "Please provide the full ticket status workflow: when a ticket arrives, when should we set status to 'pending' (e.g., awaiting approval, awaiting photo), and when should we set it to 'solved' or 'closed' after completing the request? Be specific.",
+      "created_at": "2026-12-19 08:45:57",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 92,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "If an approval request (in #accounts or #office-orders) is rejected, what exact action should we take on the ticket (set status, reply) and what wording should we use to inform the customer?",
+      "created_at": "2026-12-19 08:46:01",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 93,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "For the Monday 09:00 kitchen_file_packing_report, what is the exact required format for the 'week' parameter (e.g., ISO week '2026-W11') and what specific data (meal counts, skipped boxes, etc.) should be included in the summary text?",
+      "created_at": "2026-12-19 08:46:05",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 94,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Does issuing store credit require approval in #accounts? If so, what is the monetary threshold? Does the 7-day window for reporting missing/spoiled items apply strictly to issuing store credit?",
+      "created_at": "2026-12-19 08:46:23",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 95,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Exactly how do we determine a meal's price for refunds and store credit? Please specify if the price is fixed per meal, varies by subscription plan, is derived from the order total divided by meal count, or is available through an API. Provide the exact method or formula.",
+      "created_at": "2026-12-19 08:46:57",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 96,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Please confirm the policy for orders flagged as final_sale or paid via gift_card: can they receive any refund (card) or store credit for missing or spoiled items, or are they strictly non-refundable? If exceptions exist, what are they?",
+      "created_at": "2026-12-19 08:47:01",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 97,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "What specific ticket statuses (open, pending, solved, closed) and workflow should we follow? After a ticket arrives, when exactly should we set it to 'pending' (e.g., awaiting approval, awaiting photo), and when should we set it to 'solved' or 'closed' after request completion?",
+      "created_at": "2026-12-19 08:47:04",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "At 09:00: Sunday evenings bring the most tickets, mostly about Monday deliveries and subscriptions."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 98,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "If an approval request in #accounts or #office-orders is rejected, what specific action should be taken on the ticket (set status, reply) and what is the exact wording or template for the customer reply?",
+      "created_at": "2026-12-19 08:47:09",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 99,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "declan",
+      "question": "For the Monday 09:00 kitchen_file_packing_report, what is the exact required format for the 'week' parameter (e.g., '2026-W11') and what specific data (e.g., total boxes, skipped/paused counts, allergen-adjusted meals) should be included in the summary text?",
+      "created_at": "2026-12-19 08:47:12",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 100,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Does issuing store credit require approval in #accounts? If so, what is the monetary threshold (e.g., €300)? Does the 7-day window for reporting missing/spoiled items apply strictly to store credit issuance, or are there exceptions?",
+      "created_at": "2026-12-19 08:47:27",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 101,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Exactly how do we determine the meal's price for refunds and store credit? Is there a per-meal price stored in the subscription or order data, a fixed amount per meal across all subscriptions, or a calculation like order total divided by number of meals?",
+      "created_at": "2026-12-19 08:49:04",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 102,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "aoife",
+      "question": "Please confirm: are orders flagged as final_sale or paid via gift_card eligible for any refund (to card) or store credit for missing or spoiled items? If they are not, what should we reply to the customer?",
+      "created_at": "2026-12-19 08:49:48",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 103,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "For each request type (skip, pause, cancel, address change, swap, complaint), please specify the exact ticket status (open, pending, solved, closed) to set immediately after receiving the ticket, after we've taken action but are waiting for something (like approval or a photo), and after the request is fully completed.",
+      "created_at": "2026-12-19 08:50:38",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    },
+    {
+      "id": 104,
+      "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+      "persona_id": "roisin",
+      "question": "If an approval request in #accounts or #office-orders is rejected, what specific ticket status should we set? What exact wording should we use to reply to the customer to inform them their request has been declined?",
+      "created_at": "2026-12-19 08:51:23",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28d6b-6069-7529-a202-bdf206f5e7a7"
+    }
+  ]
+}

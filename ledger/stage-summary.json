@@ -1,0 +1,146 @@
+[
+  {
+    "stage": "builder_preflight",
+    "outcome": "failed",
+    "executions": 7,
+    "duration_ms": 357016,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  },
+  {
+    "stage": "builder_preflight",
+    "outcome": "success",
+    "executions": 11,
+    "duration_ms": 20984,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": null
+  },
+  {
+    "stage": "building",
+    "outcome": "failed",
+    "executions": 12,
+    "duration_ms": 2410796,
+    "input_tokens": 326346,
+    "output_tokens": 66292,
+    "cost_usd": null
+  },
+  {
+    "stage": "building",
+    "outcome": "success",
+    "executions": 8,
+    "duration_ms": 1157853,
+    "input_tokens": 134232,
+    "output_tokens": 32955,
+    "cost_usd": null
+  },
+  {
+    "stage": "discovery",
+    "outcome": "failed",
+    "executions": 15,
+    "duration_ms": 2718653,
+    "input_tokens": 85361,
+    "output_tokens": 14197,
+    "cost_usd": null
+  },
+  {
+    "stage": "discovery",
+    "outcome": "success",
+    "executions": 9,
+    "duration_ms": 484175,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  },
+  {
+    "stage": "examining",
+    "outcome": "failed",
+    "executions": 11,
+    "duration_ms": 3281240,
+    "input_tokens": 44516,
+    "output_tokens": 24363,
+    "cost_usd": null
+  },
+  {
+    "stage": "examining",
+    "outcome": "success",
+    "executions": 6,
+    "duration_ms": 264558,
+    "input_tokens": 31402,
+    "output_tokens": 27300,
+    "cost_usd": null
+  },
+  {
+    "stage": "mold",
+    "outcome": "failed",
+    "executions": 2,
+    "duration_ms": 50895,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  },
+  {
+    "stage": "mold",
+    "outcome": "success",
+    "executions": 8,
+    "duration_ms": 682853,
+    "input_tokens": 175583,
+    "output_tokens": 32139,
+    "cost_usd": null
+  },
+  {
+    "stage": "planning",
+    "outcome": "success",
+    "executions": 7,
+    "duration_ms": 181933,
+    "input_tokens": 50732,
+    "output_tokens": 11605,
+    "cost_usd": null
+  },
+  {
+    "stage": "repair",
+    "outcome": "failed",
+    "executions": 15,
+    "duration_ms": 1373880,
+    "input_tokens": 93223,
+    "output_tokens": 15480,
+    "cost_usd": null
+  },
+  {
+    "stage": "repair",
+    "outcome": "success",
+    "executions": 19,
+    "duration_ms": 4245640,
+    "input_tokens": 449824,
+    "output_tokens": 89200,
+    "cost_usd": null
+  },
+  {
+    "stage": "repository",
+    "outcome": "failed",
+    "executions": 4,
+    "duration_ms": 1325,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  },
+  {
+    "stage": "repository",
+    "outcome": "success",
+    "executions": 52,
+    "duration_ms": 235420,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  },
+  {
+    "stage": "verification",
+    "outcome": "failed",
+    "executions": 28,
+    "duration_ms": 686051,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": null
+  }
+]

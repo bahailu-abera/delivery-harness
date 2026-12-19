@@ -1,0 +1,62 @@
+[
+  {
+    "product_id": "product-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+    "version": "1.0.0",
+    "order_id": "ord-65f2310454f97812e95ff75375330cedf2f1c692fdc571713ee75f7e2e639c68",
+    "commit_sha": "fd205ec263fb947020866f415af09bbee1f589c7",
+    "artifact_id": null,
+    "instance_id": null,
+    "status": "rejected",
+    "created_at": "2026-12-17 08:50:32"
+  },
+  {
+    "product_id": "product-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+    "version": "1.0.0",
+    "order_id": "ord-d0497867ccee289e6baae17a5138360b95dc8b6ed7e1ba94ac45036b5b959a3e",
+    "commit_sha": "a7f067d8aa5572e8b21130d918b3f98dc7b331e8",
+    "artifact_id": null,
+    "instance_id": null,
+    "status": "rejected",
+    "created_at": "2026-12-18 09:51:09"
+  },
+  {
+    "product_id": "product-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+    "version": "1.0.0",
+    "order_id": "ord-5db786a34f4a5bba7d0d258ab09b28293f540c7999d3024fc841060307932aa2",
+    "commit_sha": "a0167b732864ebd787b995f83e4f2f368d3daf0e",
+    "artifact_id": null,
+    "instance_id": null,
+    "status": "candidate",
+    "created_at": "2026-12-19 11:03:14"
+  },
+  {
+    "product_id": "product-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+    "version": "1.0.0",
+    "order_id": "ord-aeac6132cd5fc22bf489f3446cbaf91fb507ec4ec11d69aab4d82ec02d92d61f",
+    "commit_sha": "dcf8f281dd8eb4d244857fb0772306e0afa319f2",
+    "artifact_id": "sha256:38b906af2da8d115e63c4cca3a9faea75fadd336b963874ecfe15b4a5f8397e7",
+    "instance_id": "296ff729b6a14b2c9905995327bc8e67",
+    "status": "draining",
+    "created_at": "2026-12-19 12:54:11"
+  },
+  {
+    "product_id": "product-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+    "version": "1.0.0",
+    "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+    "commit_sha": "b549d1fbf2bbcb5e168ab748ffa4477a5d07b393",
+    "artifact_id": "sha256:4d3029db11f2b31f516c6b889092b79bafbf6b73c42ea2c4905d67f0dbbb51c4",
+    "instance_id": null,
+    "status": "draining",
+    "created_at": "2026-12-19 15:55:08"
+  },
+  {
+    "product_id": "product-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+    "version": "1.1.0",
+    "order_id": "ord-0b24843ff0b8227551e6a9168be73a0f885e1ed55584ef20653708cf21cfdbde",
+    "commit_sha": "2f5b2b1464ea35d4d2fa7b0b866eea73f810bade",
+    "artifact_id": null,
+    "instance_id": null,
+    "status": "candidate",
+    "created_at": "2026-12-19 17:27:17"
+  }
+]

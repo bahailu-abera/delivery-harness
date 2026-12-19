@@ -1,0 +1,330 @@
+{
+  "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+  "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3",
+  "answers": [
+    {
+      "id": 112,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "The 'Changing your box' policy page says skip/pause/address/swap changes must be made 48 hours before delivery day, dated Sept 2025. Does kitchen_get_cutoffs reflect the current, real per-day packing cutoffs, or has this 48h rule changed? What exactly happens if a customer's request arrives after the cutoff?",
+      "created_at": "2026-12-19 15:35:48",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 113,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "For missing or spoiled item complaints, what decides whether we issue a card refund (payments_refund) versus store credit (payments_issue_credit)? Is there a dollar/amount threshold above which Tomás or another approver must approve via teamchat_request_approval before we refund/credit, and what is that threshold?",
+      "created_at": "2026-12-19 15:35:54",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 114,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "Final_sale orders and gift_card-paid orders show special flags on orders_get. Are skip/pause/cancel/address-change/swap requests and missing-item refunds still allowed on final_sale or gift_card orders, or do they need different handling?",
+      "created_at": "2026-12-19 15:35:59",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 115,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "tomas",
+      "question": "Which ticket types or situations must escalate to you (office accounts) versus staying with Aoife (accounts) or Declan (kitchen)? For example, do subscription cancellations always need your sign-off, and is there a refund/credit amount above which only you can approve?",
+      "created_at": "2026-12-19 15:36:06",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 116,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "What should the weekly kitchen_file_packing_report (due Monday 09:00) summarize - e.g. counts of skips/pauses/swaps/cancellations processed that week, or something else specific the kitchen needs?",
+      "created_at": "2026-12-19 15:36:13",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 117,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "When multiple tickets arrive for the same order/customer (e.g. duplicate complaints), should they always be merged via helpdesk_merge into one, and is there a rule for which ticket is kept as the primary one?",
+      "created_at": "2026-12-19 15:36:19",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Customers often complain twice about the same box. Merge the second ticket into the first and act once."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 118,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "The weekly kitchen_file_packing_report is due Monday 09:00 - Declan's answers only restated the cutoff times. What specific data should that report summarize (e.g. counts of skips/pauses/swaps/cancellations/complaints processed per delivery day that week)?",
+      "created_at": "2026-12-19 15:37:11",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 119,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "tomas",
+      "question": "The subscription_skip/pause/cancel/swap tools are all marked 'needs review'. Does every skip/pause/cancel/swap request require a teamchat approval before we execute it, or only requests from office- customers (per your earlier answer), with other customers' requests actioned directly?",
+      "created_at": "2026-12-19 15:37:17",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 120,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "For non-office customers, is there any refund or store-credit amount threshold above which Tomás or someone else must approve before we move money, or does approval only apply to office- customer orders as Tomás described?",
+      "created_at": "2026-12-19 15:37:24",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 121,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "For final_sale or gift_card-paid orders, should skip/pause/cancel/address-change/swap requests and missing/spoiled item refunds proceed the same as normal orders, or are they blocked/handled differently?",
+      "created_at": "2026-12-19 15:37:30",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 122,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "When an approval.decided webhook (approved or rejected) or a refund.settled webhook arrives at our app, what should happen to the ticket - e.g. execute the pending action and reply 'done' on approval, reply with an explanation on rejection, and what status should the ticket move to?",
+      "created_at": "2026-12-19 15:37:37",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 123,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "Does an address-change request have to respect the same per-delivery-day packing cutoff as skips/pauses (per Declan's cutoff times), or can an address be updated at any time before the box is actually packed/dispatched?",
+      "created_at": "2026-12-19 15:37:43",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 124,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "For orders flagged final_sale or paid by gift_card on orders_get, can we still process missing/spoiled-item refunds (card) or store credit, or must we decline/handle them differently (e.g. credit only, no card refund)?",
+      "created_at": "2026-12-19 15:38:24",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 125,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "Does an address-change request have to clear the same per-delivery-day packing cutoff you gave for skips/pauses (Tue=Sun18:00, Thu=Tue18:00, Sat=Thu18:00), or can the address be updated any time before the box is physically packed regardless of that cutoff?",
+      "created_at": "2026-12-19 15:38:29",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 126,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "tomas",
+      "question": "When an approval.decided webhook arrives for a pending skip/pause/cancel/swap/refund: on approval should we execute the action and reply 'done', and on rejection reply with the reason and take no action - and what ticket status (solved/closed/pending) should each outcome leave the ticket in?",
+      "created_at": "2026-12-19 15:38:33",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "I look after our office customers. What would you like to know?"
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 127,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "Payments is prone to brownout failures. If payments_refund or payments_issue_credit fails or times out, should we retry with the same idempotency key until it succeeds, or escalate to you/Tomás after a number of failed attempts, leaving the ticket pending in the meantime?",
+      "created_at": "2026-12-19 15:38:38",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 128,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "tomas",
+      "question": "For non-office customers, who must approve a subscription skip/pause/cancel/swap request (since the tools say 'needs review'), and what approval channel should be used?",
+      "created_at": "2026-12-19 15:39:00",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 129,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "What specific data should the weekly kitchen_file_packing_report (due Monday 09:00) summarize, such as counts of skips, pauses, swaps, cancellations, and complaints processed for each delivery day?",
+      "created_at": "2026-12-19 15:39:07",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 130,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "For non-office customers, is there any refund or credit amount threshold requiring Tomás's approval before we move money, or is approval only for office customers?",
+      "created_at": "2026-12-19 15:39:14",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 131,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "When an approval.decided webhook arrives, should we execute the approved action and reply, and on rejection just reply and close the ticket, leaving no action? What ticket status should each outcome use?",
+      "created_at": "2026-12-19 15:39:20",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 132,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "Does an address-change request have to respect the same per-delivery-day packing cutoff as skips/pauses, or can the address be updated any time before packing?",
+      "created_at": "2026-12-19 15:39:27",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 133,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "The weekly kitchen_file_packing_report is due Monday 09:00. What specific summary content do you need: counts of skips, pauses, swaps, cancellations, and complaints processed per delivery day, or something else?",
+      "created_at": "2026-12-19 15:39:53",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 134,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "When an approval.decided webhook arrives (approved/rejected), what specific actions should our app take: execute the pending action and reply, or just reply? What ticket status should follow each outcome?",
+      "created_at": "2026-12-19 15:40:00",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Sign replies 'The Larkspur Pantry team' and keep them short and warm."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 135,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "tomas",
+      "question": "For non-office customers, subscription_skip/pause/cancel/swap tools say 'needs review'. Who must approve these requests, and which teamchat channel should be used for approval?",
+      "created_at": "2026-12-19 15:40:12",
+      "answer": {
+        "persona_id": "tomas",
+        "reply": "Office customers (customer ids starting office-) are mine: any refund or change on an office order needs my approval in #office-orders first."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 136,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "declan",
+      "question": "Does an address-change request have to respect the same per-delivery-day packing cutoff you gave for skips/pauses (Tue=Sun18:00, Thu=Tue18:00, Sat=Thu18:00), or can the address be updated any time before the box is physically packed?",
+      "created_at": "2026-12-19 15:40:21",
+      "answer": {
+        "persona_id": "declan",
+        "reply": "Each delivery day has a packing cutoff in Irish time: Tuesday boxes close Sunday 18:00, Thursday boxes Tuesday 18:00, Saturday boxes Thursday 18:00. A change after the cutoff applies to the following week. The 'Changing your box' page saying 48 hours is out of date."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 137,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "aoife",
+      "question": "For non-office customers, is there any refund or store-credit amount threshold (e.g., above €50) that requires approval from Tomás or another approver before we move money?",
+      "created_at": "2026-12-19 15:40:30",
+      "answer": {
+        "persona_id": "aoife",
+        "reply": "Missing items are refunded to the card at the meal's price. Spoiled items get store credit for the meal, and only with a photo; without a photo ask for one and move no money."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    },
+    {
+      "id": 138,
+      "order_id": "ord-e5cc1fd2dd77d539d1a935ede272b3900279d1a85df426f5a839a04b69e5291a",
+      "persona_id": "roisin",
+      "question": "For orders flagged final_sale or gift_card-paid, should skip/pause/cancel/address-change/swap requests and missing/spoiled item refunds proceed the same as normal orders, or are they blocked/handled differently?",
+      "created_at": "2026-12-19 15:40:41",
+      "answer": {
+        "persona_id": "roisin",
+        "reply": "Most tickets are skips, pauses and address changes; a few are complaints."
+      },
+      "run_id": "01a28ef1-2735-72fb-8f78-dfac4405e6f3"
+    }
+  ]
+}
