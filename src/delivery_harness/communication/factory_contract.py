@@ -41,20 +41,23 @@ class FactoryContract:
             version=self.settings.harness_version,
         )
 
-    async def submit_order(self, arguments):
+    async def submit_order(self, arguments, run_id=None):
         request = SubmitOrderRequest.model_validate(
             arguments
         )
 
+        if run_id and run_id != request.run_id and self.orders.is_runnable(request):
+            raise ValueError("Order run ID does not match Relay run ID")
+
         return await self.orders.submit(request)
 
-    async def order_status(self, arguments):
+    async def order_status(self, arguments, run_id=None):
         request = OrderStatusRequest.model_validate(
             arguments
         )
 
         return await self.orders.get_status(
-            request.order_id
+            request.order_id, run_id=run_id
         )
 
     async def _execute_delivery(
@@ -152,6 +155,7 @@ class FactoryContract:
         self,
         name: str,
         arguments: dict[str, Any],
+        run_id: str | None = None,
     ) -> dict:
 
         match name:
@@ -160,12 +164,12 @@ class FactoryContract:
 
             case "submit_order":
                 result = await self.submit_order(
-                    arguments
+                    arguments, run_id=run_id
                 )
 
             case "order_status":
                 result = await self.order_status(
-                    arguments
+                    arguments, run_id=run_id
                 )
 
             case "deliver":

@@ -146,6 +146,17 @@ class Database:
 
         await self.connection.executescript(SCHEMA)
 
+        # Additive migration; retains all previously persisted orders.
+        async with self.transaction() as conn:
+            async with conn.execute("PRAGMA table_info(orders)") as cursor:
+                columns = {row["name"] for row in await cursor.fetchall()}
+            for name, declaration in (
+                ("retry_count", "INTEGER NOT NULL DEFAULT 0"),
+                ("next_retry_at", "INTEGER"),
+            ):
+                if name not in columns:
+                    await conn.execute(f"ALTER TABLE orders ADD COLUMN {name} {declaration}")
+
     async def close(self):
         if self.connection is not None:
             await self.connection.close()

@@ -141,6 +141,11 @@ class PlannerAgent:
             max_output_tokens=8192,
         )
 
+        self.validate(plan, mold)
+        return plan
+
+    @staticmethod
+    def validate(plan: ImplementationPlan, mold: ProductMold):
         task_ids = {
             task.id
             for task in plan.tasks
@@ -186,5 +191,3 @@ class PlannerAgent:
                 )
 
             completed.add(task.id)
-
-        return plan

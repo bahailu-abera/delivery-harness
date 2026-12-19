@@ -106,6 +106,7 @@ class RelayClient:
             return await self.contract.dispatch(
                 tool,
                 arguments,
+                run_id=item.get("run_id") or None,
             )
 
         if kind == "webhook":

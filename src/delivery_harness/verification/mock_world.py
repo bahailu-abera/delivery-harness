@@ -1,5 +1,7 @@
 from typing import Any
 
+from delivery_harness.verification.suite_validation import schema_errors
+
 from delivery_harness.models.verification import (
     VerificationCase,
 )
@@ -126,6 +128,16 @@ class MockWorld:
                     "Missing idempotency key"
                 )
 
+        # Validate actual arguments, not just missing required fields.
+        # Report schema paths/keywords, never private argument values.
+        violations = schema_errors(schema, arguments)
+        if violations:
+            self.errors.extend(
+                f"Invalid tool arguments: {name}: {violation}"
+                for violation in violations
+            )
+            raise RuntimeError("Tool arguments violate public input schema")
+
         for fixture in self.case.fixtures:
 
             if (
@@ -213,4 +225,5 @@ class MockWorld:
                 )
 
         return errors
+
 

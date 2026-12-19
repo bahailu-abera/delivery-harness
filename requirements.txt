@@ -12,3 +12,4 @@ pyyaml
 pytest
 pytest-asyncio
 ruff
+litellm==1.114.0

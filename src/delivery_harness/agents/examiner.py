@@ -1,3 +1,5 @@
+import logging
+
 from delivery_harness.agents.llm import (
     LLMClient,
     TokenUsage,
@@ -5,10 +7,14 @@ from delivery_harness.agents.llm import (
 
 from delivery_harness.models.mold import ProductMold
 
+from delivery_harness.verification.suite_validation import validate_suite
+
 from delivery_harness.models.verification import (
     VerificationSuite,
 )
 
+
+logger = logging.getLogger(__name__)
 
 EXAMINER_PROMPT = """
 You are an independent software examiner.
@@ -48,6 +54,32 @@ these patterns unless their exact value is known.
 Expected call counts apply across all deliveries
 within the case.
 
+CRITICAL: The mock world has no automatic default response.
+EVERY expected call with count > 0, including writes, approvals,
+payments, notifications and status updates, MUST have a compatible
+fixture with a realistic successful result. Include fixtures for
+prerequisite reads too. Include every policy-required mutating call
+in expected_calls with its count and relevant argument pattern.
+A mutating fixture without a corresponding positive expectation is
+invalid. Do not provide fixtures for forbidden tools.
+
+Patterns are partial, so match only stable, business-relevant fields.
+Never require an exact free-form reason, note, message or reply
+when the public policy does not prescribe exact wording. Omit such
+fields from expectations and fixtures, not from actual API calls.
+Do not include dynamic idempotency key values in patterns.
+
+Do not assume an optional extra mutation is permitted; distinguish
+operations mandated by policy from unnecessary operations. Do not
+invent output fields where evidence is available. Where tools lack
+output schemas, construct realistic, internally consistent results
+using the mold, tool descriptions and source evidence.
+
+A successful semantic assertion still requires all necessary mock
+responses. Never weaken an assertion to avoid a failed candidate.
+If previous_validation_errors are provided, correct the structural
+issues while independently checking all original business rules.
+
 Every case must include observable behavioral
 assertions, not just a handled response.
 
@@ -86,103 +118,28 @@ class ExaminerAgent:
         usage: TokenUsage,
     ) -> VerificationSuite:
 
-        suite = await self.llm.generate(
-            model=self.model,
-            system_prompt=EXAMINER_PROMPT,
-            data={
-                "mold": mold.model_dump(
-                    mode="json"
-                ),
-            },
-            schema=VerificationSuite,
-            usage=usage,
-            max_output_tokens=24576,
+        validation_errors = []
+        for attempt in range(1, 4):
+            usage.task_attempt = attempt - 1
+            suite = await self.llm.generate(
+                model=self.model,
+                system_prompt=EXAMINER_PROMPT,
+                data={
+                    "mold": mold.model_dump(mode="json"),
+                    "previous_validation_errors": validation_errors,
+                },
+                schema=VerificationSuite,
+                usage=usage,
+                max_output_tokens=24576,
+            )
+            validation_errors = validate_suite(mold, suite)
+            if not validation_errors:
+                return suite
+            logger.warning(
+                "Examiner suite rejected: attempt=%d defects=%d",
+                attempt, len(validation_errors),
+            )
+        raise ValueError(
+            "Examiner failed to produce a consistent verification suite: "
+            + "; ".join(validation_errors[:8])
         )
-
-        required_rules = {
-            rule.id
-            for rule in mold.business_rules
-        }
-
-        available_tools = {
-            tool["name"]
-            for tool in mold.tool_schemas
-        }
-
-        covered_rules = set()
-        case_ids = set()
-
-        if not suite.cases:
-            raise ValueError(
-                "Examiner returned no checks"
-            )
-
-        for case in suite.cases:
-
-            if case.id in case_ids:
-                raise ValueError(
-                    "Duplicate verification case ID"
-                )
-
-            case_ids.add(case.id)
-
-            if not case.rule_ids:
-                raise ValueError(
-                    "Case has no associated rules"
-                )
-
-            if not set(case.rule_ids).issubset(
-                required_rules
-            ):
-                raise ValueError(
-                    "Unknown rule in verification case"
-                )
-
-            covered_rules.update(
-                case.rule_ids
-            )
-
-            if not case.deliveries:
-                raise ValueError(
-                    "Verification case has no inputs"
-                )
-
-            if not (
-                case.expected_calls
-                or case.forbidden_tools
-            ):
-                raise ValueError(
-                    "Verification case has no "
-                    "side-effect assertions"
-                )
-
-            referenced_tools = {
-                fixture.tool
-                for fixture in case.fixtures
-            }
-
-            referenced_tools.update(
-                expectation.tool
-                for expectation in case.expected_calls
-            )
-
-            referenced_tools.update(
-                case.forbidden_tools
-            )
-
-            if not referenced_tools.issubset(
-                available_tools
-            ):
-                raise ValueError(
-                    "Examiner references unknown tools"
-                )
-
-        missing = required_rules - covered_rules
-
-        if missing:
-            raise ValueError(
-                f"Uncovered business rules: "
-                f"{sorted(missing)}"
-            )
-
-        return suite

@@ -144,6 +144,14 @@ class VerificationRunner:
                                 "Unexpected delivery status"
                             )
 
+        except httpx.HTTPStatusError as exc:
+
+            # Record only public endpoint and status, never private
+            # holdout inputs or response bodies.
+            path = exc.request.url.path
+            code = exc.response.status_code
+            errors.append(f"HTTP {code} on {path}")
+
         except Exception as exc:
 
             errors.append(
@@ -222,3 +230,4 @@ class VerificationRunner:
                 required - covered
             ),
         )
+

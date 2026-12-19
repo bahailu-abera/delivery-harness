@@ -1,4 +1,5 @@
 from functools import lru_cache
+from decimal import Decimal
 from pathlib import Path
 from typing import Literal
 
@@ -28,10 +29,30 @@ class Settings(BaseSettings):
     simhours_signing_secret: SecretStr | None = None
 
     # LLM
-    llm_provider: str = "gemini"
+    llm_provider: str = "litellm"
     gemini_api_key: SecretStr | None = None
     builder_model: str | None = None
     examiner_model: str | None = None
+    # Comma-separated LiteLLM provider/model identifiers (legacy Gemini IDs also work).
+    builder_fallback_models: str = ""
+    examiner_fallback_models: str = ""
+    repair_models: str = ""
+    llm_attempts_per_model: int = Field(default=2, ge=1, le=5)
+    llm_request_timeout: int = Field(default=150, ge=10, le=600)
+    llm_cooldown_seconds: int = Field(default=60, ge=5, le=600)
+    llm_order_retry_limit: int = Field(default=6, ge=0, le=20)
+    # Paid routes are opt-in; model pricing must be supplied explicitly.
+    llm_paid_enabled: bool = False
+    llm_paid_budget_usd: Decimal = Field(default=Decimal("3.00"), ge=0)
+    llm_paid_models_json: str = "[]"
+    llm_paid_stage_limits_json: str = (
+        '{"discovery":0.20,"mold":0.20,"planning":0.15,'
+        '"building":0.80,"examining":0.45,"repair":1.20}'
+    )
+    # Per-request token budgets; user must specify their actual provider limits.
+    llm_model_token_limits_json: str = "{}"
+    max_verification_attempts: int = Field(default=8, ge=1, le=20)
+
 
     # Persistence
     database_path: Path = Path("/data/state/harness.db")
@@ -52,6 +73,7 @@ class Settings(BaseSettings):
         default=60, ge=1, le=60
     )
     max_build_attempts: int = Field(default=3, ge=1)
+    max_startup_repairs: int = Field(default=4, ge=0, le=10)
 
     @property
     def relay_url(self) -> str:

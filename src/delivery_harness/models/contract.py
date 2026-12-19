@@ -1,6 +1,6 @@
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field, SecretStr, model_validator
+from pydantic import BaseModel, Field, PrivateAttr, SecretStr, model_validator
 
 
 OrderKind = Literal["new_product", "change"]
@@ -53,6 +53,16 @@ class SubmitOrderRequest(BaseModel):
 
     product_id: str | None = None
     model_gateway: dict[str, Any] | None = None
+
+    # Worker-only identity; never accepted from or serialized to Sim Hours.
+    _storage_order_id: str | None = PrivateAttr(default=None)
+
+    @property
+    def storage_order_id(self) -> str:
+        return self._storage_order_id or self.order_id
+
+    def bind_storage_id(self, value: str) -> None:
+        self._storage_order_id = value
 
     @model_validator(mode="after")
     def validate_change(self):

@@ -1,3 +1,5 @@
+import os
+import tempfile
 from pathlib import Path, PurePosixPath
 
 from delivery_harness.models.product import (
@@ -154,6 +156,7 @@ class Workspace:
         self,
         operations: list[FileOperation],
         allowed_paths: set[str],
+        dry_run: bool = False,
     ):
 
         if len(operations) > self.MAX_FILES:
@@ -234,6 +237,9 @@ class Workspace:
                 "Workspace size exceeded"
             )
 
+        if dry_run:
+            return projected
+
         for operation, target in validated:
 
             if operation.operation == "delete":
@@ -248,7 +254,20 @@ class Workspace:
                     exist_ok=True,
                 )
 
-                target.write_text(
-                    operation.content,
-                    encoding="utf-8",
-                )
+                # A process interruption must not leave a truncated file.
+                temp_name = None
+                try:
+                    with tempfile.NamedTemporaryFile(
+                        mode="w", encoding="utf-8", dir=target.parent,
+                        prefix=".harness-", delete=False,
+                    ) as temporary:
+                        temp_name = temporary.name
+                        temporary.write(operation.content)
+                        temporary.flush()
+                        os.fsync(temporary.fileno())
+                    os.replace(temp_name, target)
+                finally:
+                    if temp_name is not None:
+                        Path(temp_name).unlink(missing_ok=True)
+
+        return projected

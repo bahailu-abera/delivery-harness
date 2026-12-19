@@ -31,3 +31,40 @@ build/
 
 # OS
 .DS_Store
+
+# Credentials
+.env
+.env.*
+!.env.example
+!*.env.example
+*.pem
+*.key
+
+# Runtime data
+/data/
+/diagnostics/
+*.log
+*.db
+*.db-shm
+*.db-wal
+
+# Manual product experiments
+/manual/
+/optional_practice/
+/larkspur-product.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+
+/submission-audit.txt
+/submission-docs-audit.txt
