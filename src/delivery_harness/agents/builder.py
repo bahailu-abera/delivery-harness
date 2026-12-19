@@ -30,6 +30,8 @@ class BuildTaskExhausted(RuntimeError):
     """The task produced no valid file operations within its local retry budget."""
 
 
+from delivery_harness.infrastructure.mcp_probe import TRANSPORT_GUIDANCE
+
 BUILDER_PROMPT = """
 You are an autonomous software implementation agent.
 
@@ -179,6 +181,8 @@ Do not attempt to reconstruct private test cases.
 Return only file operations and a summary.
 """
 
+
+BUILDER_PROMPT += TRANSPORT_GUIDANCE
 
 class BuilderAgent:
 

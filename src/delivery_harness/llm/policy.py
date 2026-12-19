@@ -33,6 +33,11 @@ def route_candidates(free, paid, *, task_type=None, complexity="normal",
     # Unknown/unclassified work is intentionally never allowed to spend money.
     if task_type not in set(STAGE_TASKS.values()) | {"generation"}:
         return list(free)
+    # Optional premium-first routing for all classified stages.
+    import os
+    if os.getenv("LLM_ROUTING_MODE") == "premium_first":
+        return premium + economy + free
+
     if task_type in {"specification", "test_generation", "debugging"}:
         return premium + economy + free
     if task_type == "code":

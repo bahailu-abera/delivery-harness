@@ -68,3 +68,8 @@ htmlcov/
 
 /submission-audit.txt
 /submission-docs-audit.txt
+/compose.premium.yaml
+/compose.single-check.yaml
+/larkspur-current-source.txt
+/p0_fix/
+/remaining_fix/

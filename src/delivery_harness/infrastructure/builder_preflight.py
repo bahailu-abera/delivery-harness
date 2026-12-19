@@ -8,6 +8,8 @@ from pathlib import Path
 
 import httpx
 
+from delivery_harness.infrastructure.mcp_probe import transport_diagnostics, probe_candidate
+
 from delivery_harness.agents.builder_context import generate_batch
 from delivery_harness.agents.builder import BUILDER_PROMPT, BuildTaskExhausted
 from delivery_harness.infrastructure.build_checkpoint import atomic_json, digest
@@ -60,6 +62,9 @@ async def smoke(backend, mold, files):
                 compile(s, p, "exec")
             except SyntaxError as exc:
                 return f"SyntaxError: {p}:{exc.lineno}: {exc.msg}"
+    transport_error = transport_diagnostics(files)
+    if transport_error:
+        return transport_error
     advisory = import_diagnostics(files)
     with tempfile.TemporaryDirectory(prefix="builder-preflight-") as tmp:
         root = Path(tmp)
@@ -72,6 +77,10 @@ async def smoke(backend, mold, files):
         )
         instance = None
         try:
+            if await probe_candidate(artifact, mold, root / "mcp-probe-state"):
+                logger.info("Builder MCP round-trip preflight passed")
+            else:
+                logger.warning("No eligible zero-argument MCP service; dynamic probe not run")
             instance = await backend.start(
                 artifact=artifact, world_url="http://127.0.0.1:9",
                 world_token="debug-token", state_directory=root / "state",

@@ -1526,11 +1526,8 @@ class Pipeline:
                     },
                 )
 
-            if not isinstance(result, dict):
-
-                raise RuntimeError(
-                    "Unexpected release acknowledgement"
-                )
+            from delivery_harness.infrastructure.release_ack import release_ack
+            result = release_ack(result)
 
             if (
                 result.get("order_id") != order.order_id
